@@ -13,6 +13,19 @@
     "timeZone": "America/Argentina/Buenos_Aires"
   },
   {
+    "id": "yt-ZYVQCcUeVL4",
+    "name": "EN VIVO 24/7 | Buenos Aires, Argentina 🇦🇷 | Cámara PTZ Hikvision 36X en 4MP",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "latitude": -34.604,
+    "longitude": -58.382,
+    "player": "youtube",
+    "youtubeVideoId": "ZYVQCcUeVL4",
+    "provider": "Boaz Soluciones",
+    "timeZone": "America/Argentina/Buenos_Aires"
+  },
+  {
     "id": "yt-I2VvSE0fyz4",
     "name": "NECOCHEA EN VIVO, Mirá la mejor playa Argentina en vivo. 24/7",
     "city": "Buenos Aires",
@@ -232,6 +245,19 @@
     "youtubeVideoId": "WyuvxYlnA60",
     "provider": "Live Airways Australia",
     "timeZone": "Australia/Perth"
+  },
+  {
+    "id": "yt-edz0ux7JClE",
+    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
+    "city": "Sydney",
+    "country": "Australia",
+    "countryCode": "AU",
+    "latitude": 32.71574,
+    "longitude": -117.16108,
+    "player": "youtube",
+    "youtubeVideoId": "edz0ux7JClE",
+    "provider": "San Diego Web Cam",
+    "timeZone": "Australia/Sydney"
   },
   {
     "id": "yt-6FLSjlQhiKo",
@@ -507,6 +533,19 @@
     "timeZone": "America/Edmonton"
   },
   {
+    "id": "yt-o6_BZMJWZKc",
+    "name": "Goat’s Eye Base",
+    "city": "Banff",
+    "country": "Canada",
+    "countryCode": "CA",
+    "latitude": 51.178,
+    "longitude": -115.571,
+    "player": "youtube",
+    "youtubeVideoId": "o6_BZMJWZKc",
+    "provider": "Banff Sunshine Village",
+    "timeZone": "America/Edmonton"
+  },
+  {
     "id": "yt-AspLvGaVG-4",
     "name": "LIVE Trains Railcam | Essex, Montana",
     "city": "Banff",
@@ -598,19 +637,6 @@
     "timeZone": "America/Toronto"
   },
   {
-    "id": "yt-nD9t2DdlSvc",
-    "name": "LIVE Montreal Trudeau Airport CYUL 24/7 Webcam Runway 24L",
-    "city": "Montreal",
-    "country": "Canada",
-    "countryCode": "CA",
-    "latitude": 45.502,
-    "longitude": -73.567,
-    "player": "youtube",
-    "youtubeVideoId": "nD9t2DdlSvc",
-    "provider": "Moore Equipment Ltd.",
-    "timeZone": "America/Toronto"
-  },
-  {
     "id": "yt-ygedW8Q-pOc",
     "name": "Ottawa LIVE Camera | Canada",
     "city": "Montreal",
@@ -663,6 +689,19 @@
     "timeZone": "America/Toronto"
   },
   {
+    "id": "yt-XCxWB9kHkmM",
+    "name": "LIVE Trains Railcam | London, Ontario",
+    "city": "Toronto",
+    "country": "Canada",
+    "countryCode": "CA",
+    "latitude": 42.98492,
+    "longitude": -81.24528,
+    "player": "youtube",
+    "youtubeVideoId": "XCxWB9kHkmM",
+    "provider": "LIVE Trains",
+    "timeZone": "America/Toronto"
+  },
+  {
     "id": "yt-sVHoufTzJ7Y",
     "name": "LIVE | Clock - EST (Current time)",
     "city": "Toronto",
@@ -686,19 +725,6 @@
     "player": "youtube",
     "youtubeVideoId": "HongS1sx4pY",
     "provider": "TorontoLive4k",
-    "timeZone": "America/Toronto"
-  },
-  {
-    "id": "yt-fN586RdyTuQ",
-    "name": "Toronto Downtown Live | Tuesday Night Walkabout in -2 Freezing Temps",
-    "city": "Toronto",
-    "country": "Canada",
-    "countryCode": "CA",
-    "latitude": 43.65483,
-    "longitude": -79.38845,
-    "player": "youtube",
-    "youtubeVideoId": "fN586RdyTuQ",
-    "provider": "MaoChow Adventure ",
     "timeZone": "America/Toronto"
   },
   {
@@ -1011,6 +1037,19 @@
     "player": "youtube",
     "youtubeVideoId": "oNpNy2UPP5Q",
     "provider": "FOX21 News",
+    "timeZone": "Europe/Paris"
+  },
+  {
+    "id": "yt-5l07J-BrT5w",
+    "name": "Live Deer Cam 24/7 | Whitetail Deer Feeding Live from Canada",
+    "city": "Nice",
+    "country": "France",
+    "countryCode": "FR",
+    "latitude": 56.13037,
+    "longitude": -106.34677,
+    "player": "youtube",
+    "youtubeVideoId": "5l07J-BrT5w",
+    "provider": "Deer Streams",
     "timeZone": "Europe/Paris"
   },
   {
@@ -1363,19 +1402,6 @@
     "youtubeVideoId": "sE9Bnxqd0EU",
     "provider": "Live Airways India 1",
     "timeZone": "Asia/Kolkata"
-  },
-  {
-    "id": "yt-onXhMdHEx54",
-    "name": "Arkaluna Kintamani Weather Live Cam • Mount Batur Sunrise • Bali Live Webcam",
-    "city": "Bali",
-    "country": "Indonesia",
-    "countryCode": "ID",
-    "latitude": -8.25909,
-    "longitude": 115.33744,
-    "player": "youtube",
-    "youtubeVideoId": "onXhMdHEx54",
-    "provider": "Arkaluna Resort & Adventure, Kintamani - Bali.",
-    "timeZone": "Asia/Makassar"
   },
   {
     "id": "yt-L1duJDAqbJY",
@@ -2003,7 +2029,7 @@
   },
   {
     "id": "yt-YZMZSqz9fx8",
-    "name": "大阪ライブカメラ 【LIVE】大阪 心斎橋 ユニクロ前 24時間ライブカメラ｜高感度屋外IPカメラ配信｜FST.NET",
+    "name": "大阪ライブカメラ 【LIVE】大阪 心斎橋 ユニクロ前 24時間ライブカメラ｜高感度屋外IPカメラ配信｜FST.NET 神戸・南京町のライブカメラも配信中！",
     "city": "Osaka",
     "country": "Japan",
     "countryCode": "JP",
@@ -2561,6 +2587,19 @@
     "timeZone": "Europe/Oslo"
   },
   {
+    "id": "yt-w_ol0TmMWKY",
+    "name": "Destin Florida LIVE Cam HarborWalk Village & Destin Harbor",
+    "city": "Panama City",
+    "country": "Panama",
+    "countryCode": "PA",
+    "latitude": 8.983,
+    "longitude": -79.517,
+    "player": "youtube",
+    "youtubeVideoId": "w_ol0TmMWKY",
+    "provider": "Beach TV - Panama City Beach",
+    "timeZone": "America/Panama"
+  },
+  {
     "id": "yt-JE2CGFclrRg",
     "name": "LIVE Tropical Hummingbird Cam: Canopy Tower – Soberanía National Park, Panama |",
     "city": "Panama City",
@@ -2584,19 +2623,6 @@
     "player": "youtube",
     "youtubeVideoId": "pzWkmPxhW6I",
     "provider": "Beach TV - Panama City Beach",
-    "timeZone": "America/Panama"
-  },
-  {
-    "id": "yt-bzfCbXAjk4s",
-    "name": "Panamá EN VIVO 24/7 · Panama City Live 24/7",
-    "city": "Panama City",
-    "country": "Panama",
-    "countryCode": "PA",
-    "latitude": 8.983,
-    "longitude": -79.517,
-    "player": "youtube",
-    "youtubeVideoId": "bzfCbXAjk4s",
-    "provider": "Panama City Live Cam",
     "timeZone": "America/Panama"
   },
   {
@@ -2730,7 +2756,7 @@
     "timeZone": "Asia/Manila"
   },
   {
-    "id": "yt-_XV-YelcTJA",
+    "id": "yt-yG6bbzGwxCs",
     "name": "Warszawa na żywo 🇵🇱 | Warsaw LIVE – panorama i Stadion Narodowy / City Skyline &",
     "city": "Warsaw",
     "country": "Poland",
@@ -2738,7 +2764,7 @@
     "latitude": 52.23,
     "longitude": 21.012,
     "player": "youtube",
-    "youtubeVideoId": "_XV-YelcTJA",
+    "youtubeVideoId": "yG6bbzGwxCs",
     "provider": "Warsaw Livestream",
     "timeZone": "Europe/Warsaw"
   },
@@ -3146,7 +3172,7 @@
     "timeZone": "Europe/Madrid"
   },
   {
-    "id": "yt-yGoh-LUXFB4",
+    "id": "yt-ZGdeN8bJAog",
     "name": "Barcelona Live Camera with ambient sound in 4K UHD",
     "city": "Barcelona",
     "country": "Spain",
@@ -3154,7 +3180,7 @@
     "latitude": 41.388,
     "longitude": 2.17,
     "player": "youtube",
-    "youtubeVideoId": "yGoh-LUXFB4",
+    "youtubeVideoId": "ZGdeN8bJAog",
     "provider": "Barcelona_Views",
     "timeZone": "Europe/Madrid"
   },
@@ -3234,6 +3260,19 @@
     "player": "youtube",
     "youtubeVideoId": "wVOsgHZyHZ0",
     "provider": "SkyRadar 24",
+    "timeZone": "Europe/Madrid"
+  },
+  {
+    "id": "yt-d99lVxlnuyM",
+    "name": "Madrid Skyline LIVE 24/7 Real-Time City Views, Day to Night",
+    "city": "Madrid",
+    "country": "Spain",
+    "countryCode": "ES",
+    "latitude": 40.41673,
+    "longitude": -3.70329,
+    "player": "youtube",
+    "youtubeVideoId": "d99lVxlnuyM",
+    "provider": "Madrid Live Skyline Music",
     "timeZone": "Europe/Madrid"
   },
   {
@@ -3614,6 +3653,19 @@
     "timeZone": "Europe/Kyiv"
   },
   {
+    "id": "yt-ULL7ki78Ho0",
+    "name": "UKRAINE LIVE NOW Real-Time Cameras Kyiv, Kharkiv, Odesa, Zaporizhzhia, Donetsk a",
+    "city": "Kyiv",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "latitude": 50.45,
+    "longitude": 30.524,
+    "player": "youtube",
+    "youtubeVideoId": "ULL7ki78Ho0",
+    "provider": "Aurelian Mocanu",
+    "timeZone": "Europe/Kyiv"
+  },
+  {
     "id": "yt-e2gC37ILQmk",
     "name": "Ukraine live cam from Kyiv, Odessa, Kharkiv, Kramatorsk, Sloviansk, Donetsk, Dni",
     "city": "Kyiv",
@@ -3679,19 +3731,6 @@
     "timeZone": "Europe/London"
   },
   {
-    "id": "yt-oXCMjtW8Mc8",
-    "name": "LIVE! Brighton City Airport - Apron Cam",
-    "city": "Brighton",
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "latitude": 50.822,
-    "longitude": -0.137,
-    "player": "youtube",
-    "youtubeVideoId": "oXCMjtW8Mc8",
-    "provider": "Brighton City Airport",
-    "timeZone": "Europe/London"
-  },
-  {
     "id": "yt-zqVnJDJIBgA",
     "name": "Lyme Regis (UK) Live Webcam @ Swim Cafe, Bar & Restaurant",
     "city": "Brighton",
@@ -3715,6 +3754,19 @@
     "player": "youtube",
     "youtubeVideoId": "2eQlFsurl-s",
     "provider": "Beach Life Cams",
+    "timeZone": "Europe/London"
+  },
+  {
+    "id": "yt-8HOmVCLZszY",
+    "name": "Palisades Tahoe LIVE Cam | Lake Tahoe Snow, Ski Slopes & Mountain Views",
+    "city": "Brighton",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "latitude": 39.19061,
+    "longitude": -120.24839,
+    "player": "youtube",
+    "youtubeVideoId": "8HOmVCLZszY",
+    "provider": "Ozolio Live",
     "timeZone": "Europe/London"
   },
   {
@@ -3757,7 +3809,7 @@
     "timeZone": "Europe/London"
   },
   {
-    "id": "yt-C-MfmfQ0Jzs",
+    "id": "yt-J4t70XCZyZ0",
     "name": "UK LIVE 24/7 | Cities, Coastlines & Countryside | United Kingdom Live Cams",
     "city": "Edinburgh",
     "country": "United Kingdom",
@@ -3765,7 +3817,7 @@
     "latitude": 55.953,
     "longitude": -3.189,
     "player": "youtube",
-    "youtubeVideoId": "C-MfmfQ0Jzs",
+    "youtubeVideoId": "J4t70XCZyZ0",
     "provider": "World Live Cam 24",
     "timeZone": "Europe/London"
   },
@@ -3780,6 +3832,19 @@
     "player": "youtube",
     "youtubeVideoId": "zMCea32gpmg",
     "provider": "EarthCam",
+    "timeZone": "Europe/London"
+  },
+  {
+    "id": "yt-9dVIYvSpT64",
+    "name": "Heathrow Airport Live - STRONG CROSSWIND Wednesday 16th December 2026",
+    "city": "London",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "latitude": 51.46799,
+    "longitude": -0.45505,
+    "player": "youtube",
+    "youtubeVideoId": "9dVIYvSpT64",
+    "provider": "Flight Focus 365",
     "timeZone": "Europe/London"
   },
   {
@@ -3806,19 +3871,6 @@
     "player": "youtube",
     "youtubeVideoId": "PG_o_ENLQVQ",
     "provider": "Notting Hill Gate Cam",
-    "timeZone": "Europe/London"
-  },
-  {
-    "id": "yt-XCxWB9kHkmM",
-    "name": "LIVE Trains Railcam | London, Ontario",
-    "city": "London",
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "latitude": 42.98492,
-    "longitude": -81.24528,
-    "player": "youtube",
-    "youtubeVideoId": "XCxWB9kHkmM",
-    "provider": "LIVE Trains",
     "timeZone": "Europe/London"
   },
   {
@@ -4147,6 +4199,19 @@
     "timeZone": "Pacific/Honolulu"
   },
   {
+    "id": "yt-mrUciA_XZxA",
+    "name": "LIVE NOW: Wailea Beach LIVE Cam | Wailea Beach Resort – Marriott, Maui, Hawaii",
+    "city": "Honolulu",
+    "country": "United States",
+    "countryCode": "US",
+    "latitude": 20.68789,
+    "longitude": -156.4428,
+    "player": "youtube",
+    "youtubeVideoId": "mrUciA_XZxA",
+    "provider": "Ozolio Plus",
+    "timeZone": "Pacific/Honolulu"
+  },
+  {
     "id": "yt-YXji6UQ0bwY",
     "name": "Live From Sheraton Maui Resort & Spa | Maui Beach Webcam | Kaanapali Beach Hawai",
     "city": "Honolulu",
@@ -4157,19 +4222,6 @@
     "player": "youtube",
     "youtubeVideoId": "YXji6UQ0bwY",
     "provider": "Ozolio Live",
-    "timeZone": "Pacific/Honolulu"
-  },
-  {
-    "id": "yt-QzQ-7eiMw1w",
-    "name": "Live Now: 24/7 Hawaii Humpback Whale Marine Sanctuary in Maui, Hawaii in 4K Ultr",
-    "city": "Honolulu",
-    "country": "United States",
-    "countryCode": "US",
-    "latitude": 20.95417,
-    "longitude": -156.68972,
-    "player": "youtube",
-    "youtubeVideoId": "QzQ-7eiMw1w",
-    "provider": "afarTV",
     "timeZone": "Pacific/Honolulu"
   },
   {
