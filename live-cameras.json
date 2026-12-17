@@ -13,19 +13,6 @@
     "timeZone": "America/Argentina/Buenos_Aires"
   },
   {
-    "id": "yt-ZYVQCcUeVL4",
-    "name": "EN VIVO 24/7 | Buenos Aires, Argentina 🇦🇷 | Cámara PTZ Hikvision 36X en 4MP",
-    "city": "Buenos Aires",
-    "country": "Argentina",
-    "countryCode": "AR",
-    "latitude": -34.604,
-    "longitude": -58.382,
-    "player": "youtube",
-    "youtubeVideoId": "ZYVQCcUeVL4",
-    "provider": "Boaz Soluciones",
-    "timeZone": "America/Argentina/Buenos_Aires"
-  },
-  {
     "id": "yt-I2VvSE0fyz4",
     "name": "NECOCHEA EN VIVO, Mirá la mejor playa Argentina en vivo. 24/7",
     "city": "Buenos Aires",
@@ -247,19 +234,6 @@
     "timeZone": "Australia/Perth"
   },
   {
-    "id": "yt-edz0ux7JClE",
-    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
-    "city": "Sydney",
-    "country": "Australia",
-    "countryCode": "AU",
-    "latitude": 32.71574,
-    "longitude": -117.16108,
-    "player": "youtube",
-    "youtubeVideoId": "edz0ux7JClE",
-    "provider": "San Diego Web Cam",
-    "timeZone": "Australia/Sydney"
-  },
-  {
     "id": "yt-6FLSjlQhiKo",
     "name": "Sydney Harbour Live Camera 🇦🇺 | Clean Bridge & Opera House View",
     "city": "Sydney",
@@ -270,6 +244,19 @@
     "player": "youtube",
     "youtubeVideoId": "6FLSjlQhiKo",
     "provider": "Sydney Harbour LIVE",
+    "timeZone": "Australia/Sydney"
+  },
+  {
+    "id": "yt-Kdswuf_QmyE",
+    "name": "Sydney Transport LIVE Every train, metro, bus & ferry moving now | Thu, 17 Dec",
+    "city": "Sydney",
+    "country": "Australia",
+    "countryCode": "AU",
+    "latitude": -33.869,
+    "longitude": 151.209,
+    "player": "youtube",
+    "youtubeVideoId": "Kdswuf_QmyE",
+    "provider": "Australia Live 24",
     "timeZone": "Australia/Sydney"
   },
   {
@@ -569,6 +556,19 @@
     "player": "youtube",
     "youtubeVideoId": "xsRDTfuksyI",
     "provider": "DELTATECH Calgary",
+    "timeZone": "America/Edmonton"
+  },
+  {
+    "id": "yt-5l07J-BrT5w",
+    "name": "Live Deer Cam 24/7 | Whitetail Deer Feeding Live from Canada",
+    "city": "Banff",
+    "country": "Canada",
+    "countryCode": "CA",
+    "latitude": 56.13037,
+    "longitude": -106.34677,
+    "player": "youtube",
+    "youtubeVideoId": "5l07J-BrT5w",
+    "provider": "Deer Streams",
     "timeZone": "America/Edmonton"
   },
   {
@@ -1040,19 +1040,6 @@
     "timeZone": "Europe/Paris"
   },
   {
-    "id": "yt-5l07J-BrT5w",
-    "name": "Live Deer Cam 24/7 | Whitetail Deer Feeding Live from Canada",
-    "city": "Nice",
-    "country": "France",
-    "countryCode": "FR",
-    "latitude": 56.13037,
-    "longitude": -106.34677,
-    "player": "youtube",
-    "youtubeVideoId": "5l07J-BrT5w",
-    "provider": "Deer Streams",
-    "timeZone": "Europe/Paris"
-  },
-  {
     "id": "yt-9EZWvHjok0U",
     "name": "Santa's Workshop Live 2026 (Interactive Edition)",
     "city": "Nice",
@@ -1352,6 +1339,19 @@
     "timeZone": "Europe/Athens"
   },
   {
+    "id": "yt-icuA-hcyXLU",
+    "name": "Hong Kong live camera",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "countryCode": "HK",
+    "latitude": 22.32,
+    "longitude": 114.169,
+    "player": "youtube",
+    "youtubeVideoId": "icuA-hcyXLU",
+    "provider": "Hong Kong live camera",
+    "timeZone": "Asia/Hong_Kong"
+  },
+  {
     "id": "yt-ygC5wni2DMQ",
     "name": "【LIVE】Hong Kong Int'l Airport (VHHH/HKG) ATC Tracking｜香港國際機場｜即時航班動態＆塔台通訊",
     "city": "Hong Kong",
@@ -1414,6 +1414,45 @@
     "player": "youtube",
     "youtubeVideoId": "L1duJDAqbJY",
     "provider": "Bali Weather Live Stream",
+    "timeZone": "Asia/Makassar"
+  },
+  {
+    "id": "yt-oOsQml7muyc",
+    "name": "INDONESIA LIVE 24/7 | Jakarta, Bali, Surabaya | CCTV Indonesia Langsung 24 Jam",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": -8.409,
+    "longitude": 115.189,
+    "player": "youtube",
+    "youtubeVideoId": "oOsQml7muyc",
+    "provider": "World Live Cam 24",
+    "timeZone": "Asia/Makassar"
+  },
+  {
+    "id": "yt-ct7IRmzDggk",
+    "name": "San Diego Shelter Island (N) Live Web Cam",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": 32.71943,
+    "longitude": -117.22042,
+    "player": "youtube",
+    "youtubeVideoId": "ct7IRmzDggk",
+    "provider": "San Diego Web Cam",
+    "timeZone": "Asia/Makassar"
+  },
+  {
+    "id": "yt-cvP_F-c2Upw",
+    "name": "The Rooftop Bar | Oceanside, CA | San Diego Web Cam",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": 33.19457,
+    "longitude": -117.38279,
+    "player": "youtube",
+    "youtubeVideoId": "cvP_F-c2Upw",
+    "provider": "San Diego Web Cam",
     "timeZone": "Asia/Makassar"
   },
   {
@@ -2080,15 +2119,15 @@
     "timeZone": "Asia/Tokyo"
   },
   {
-    "id": "yt-wRYonRnKsKw",
+    "id": "yt-T8K4Lp_AY9s",
     "name": "【LIVE】いまの札幌・すすきの交差点 | 24時間ライブカメラ",
     "city": "Sapporo",
     "country": "Japan",
     "countryCode": "JP",
-    "latitude": 43.062,
-    "longitude": 141.354,
+    "latitude": 43.05546,
+    "longitude": 141.35359,
     "player": "youtube",
-    "youtubeVideoId": "wRYonRnKsKw",
+    "youtubeVideoId": "T8K4Lp_AY9s",
     "provider": "SODANEチャンネル",
     "timeZone": "Asia/Tokyo"
   },
@@ -2340,6 +2379,32 @@
     "timeZone": "Africa/Windhoek"
   },
   {
+    "id": "yt-ElckJp_ggJ4",
+    "name": "KATHMANDU LIVE CAM 🇳🇵 | NEPAL'S CAPITAL CITY LIVE | WEBCAM NEPAL",
+    "city": "Kathmandu",
+    "country": "Nepal",
+    "countryCode": "NP",
+    "latitude": 27.717,
+    "longitude": 85.324,
+    "player": "youtube",
+    "youtubeVideoId": "ElckJp_ggJ4",
+    "provider": "\tWEBCAM NEPAL – PLACES",
+    "timeZone": "Asia/Kathmandu"
+  },
+  {
+    "id": "yt-1U-vWX80AAw",
+    "name": "WEBCAM NEPAL LIVE - KATHMANDU PTZ",
+    "city": "Kathmandu",
+    "country": "Nepal",
+    "countryCode": "NP",
+    "latitude": 27.717,
+    "longitude": 85.324,
+    "player": "youtube",
+    "youtubeVideoId": "1U-vWX80AAw",
+    "provider": "\tWEBCAM NEPAL – PLACES",
+    "timeZone": "Asia/Kathmandu"
+  },
+  {
     "id": "yt-1phWWCgzXgM",
     "name": "Amsterdam - Stationseiland - Centraal station (4G mobile connection)",
     "city": "Amsterdam",
@@ -2416,19 +2481,6 @@
     "youtubeVideoId": "43qH0tDA6lM",
     "provider": "WebCam NL",
     "timeZone": "Europe/Amsterdam"
-  },
-  {
-    "id": "yt-w3_h8RSRa0o",
-    "name": "24/7 LIVE: Beach Haven in Auckland New Zealand | Sea Views, Coastal Birds & Suns",
-    "city": "Auckland",
-    "country": "New Zealand",
-    "countryCode": "NZ",
-    "latitude": -36.849,
-    "longitude": 174.763,
-    "player": "youtube",
-    "youtubeVideoId": "w3_h8RSRa0o",
-    "provider": "Pablo Stockto",
-    "timeZone": "Pacific/Auckland"
   },
   {
     "id": "yt-wVtzYZkjQS8",
@@ -2756,7 +2808,7 @@
     "timeZone": "Asia/Manila"
   },
   {
-    "id": "yt-yG6bbzGwxCs",
+    "id": "yt-fa1DIsKxVQQ",
     "name": "Warszawa na żywo 🇵🇱 | Warsaw LIVE – panorama i Stadion Narodowy / City Skyline &",
     "city": "Warsaw",
     "country": "Poland",
@@ -2764,7 +2816,7 @@
     "latitude": 52.23,
     "longitude": 21.012,
     "player": "youtube",
-    "youtubeVideoId": "yG6bbzGwxCs",
+    "youtubeVideoId": "fa1DIsKxVQQ",
     "provider": "Warsaw Livestream",
     "timeZone": "Europe/Warsaw"
   },
@@ -3104,6 +3156,19 @@
     "player": "youtube",
     "youtubeVideoId": "lYoiW-Xefjs",
     "provider": "홍대라이브 - Hongdae Live view",
+    "timeZone": "Asia/Seoul"
+  },
+  {
+    "id": "yt-1GBt_oCDqko",
+    "name": "[4K] 서울 동대문 라이브 SEOUL DDP LIVE CAMERA CITYPOP",
+    "city": "Seoul",
+    "country": "South Korea",
+    "countryCode": "KR",
+    "latitude": 37.567,
+    "longitude": 126.978,
+    "player": "youtube",
+    "youtubeVideoId": "1GBt_oCDqko",
+    "provider": "DDP Live Seoul",
     "timeZone": "Asia/Seoul"
   },
   {
@@ -3510,6 +3575,19 @@
     "timeZone": "Asia/Bangkok"
   },
   {
+    "id": "yt-ErHJBXTmm2Q",
+    "name": "【24Ｈ：LIVE】東京 新宿 歌舞伎町 交差点 ライブカメラ / Tokyo Shinjuku Kabukicho Live Camera【テイケイ屋上カメラ",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "latitude": 35.69608,
+    "longitude": 139.70263,
+    "player": "youtube",
+    "youtubeVideoId": "ErHJBXTmm2Q",
+    "provider": "テイケイ公式チャンネル",
+    "timeZone": "Asia/Bangkok"
+  },
+  {
     "id": "yt-OkQ0utdxwBY",
     "name": "Live Bangkok tour Walking tour Bangkok Hot places ‍ Night walks in Thailand 방콕 태",
     "city": "Pattaya",
@@ -3520,6 +3598,45 @@
     "player": "youtube",
     "youtubeVideoId": "OkQ0utdxwBY",
     "provider": "Watchers Club",
+    "timeZone": "Asia/Bangkok"
+  },
+  {
+    "id": "yt-YZKlnKfOO6g",
+    "name": "Pattaya Beach Road CAM, - links to Air Quality, Weather",
+    "city": "Pattaya",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "latitude": 12.927,
+    "longitude": 100.877,
+    "player": "youtube",
+    "youtubeVideoId": "YZKlnKfOO6g",
+    "provider": "PattayaBob360IRL",
+    "timeZone": "Asia/Bangkok"
+  },
+  {
+    "id": "yt-Yz0XRnXS268",
+    "name": "SOUTH PATTAYA LIVE CAM",
+    "city": "Pattaya",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "latitude": 12.927,
+    "longitude": 100.877,
+    "player": "youtube",
+    "youtubeVideoId": "Yz0XRnXS268",
+    "provider": "SOUTH PATTAYA LIVE CAM",
+    "timeZone": "Asia/Bangkok"
+  },
+  {
+    "id": "yt-u2JIj6-nHmw",
+    "name": "Soi Buakhao, Pattaya Live, Thailand",
+    "city": "Pattaya",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "latitude": 12.927,
+    "longitude": 100.877,
+    "player": "youtube",
+    "youtubeVideoId": "u2JIj6-nHmw",
+    "provider": "ole petter løbak (ice_baby)",
     "timeZone": "Asia/Bangkok"
   },
   {
@@ -3628,7 +3745,7 @@
   },
   {
     "id": "yt-fKgK_p9ruYM",
-    "name": "iGA Istanbul Airport Live",
+    "name": "iGA Istanbul Airport | Camera 1 LIVE",
     "city": "Istanbul",
     "country": "Türkiye",
     "countryCode": "TR",
@@ -3650,19 +3767,6 @@
     "player": "youtube",
     "youtubeVideoId": "5_PNhQjQxaU",
     "provider": "Live Perspectives",
-    "timeZone": "Europe/Kyiv"
-  },
-  {
-    "id": "yt-ULL7ki78Ho0",
-    "name": "UKRAINE LIVE NOW Real-Time Cameras Kyiv, Kharkiv, Odesa, Zaporizhzhia, Donetsk a",
-    "city": "Kyiv",
-    "country": "Ukraine",
-    "countryCode": "UA",
-    "latitude": 50.45,
-    "longitude": 30.524,
-    "player": "youtube",
-    "youtubeVideoId": "ULL7ki78Ho0",
-    "provider": "Aurelian Mocanu",
     "timeZone": "Europe/Kyiv"
   },
   {
@@ -3731,6 +3835,19 @@
     "timeZone": "Europe/London"
   },
   {
+    "id": "yt-9YdCMPNcl30",
+    "name": "LIVE! Brighton City Airport - Apron Cam",
+    "city": "Brighton",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "latitude": 50.822,
+    "longitude": -0.137,
+    "player": "youtube",
+    "youtubeVideoId": "9YdCMPNcl30",
+    "provider": "Brighton City Airport",
+    "timeZone": "Europe/London"
+  },
+  {
     "id": "yt-zqVnJDJIBgA",
     "name": "Lyme Regis (UK) Live Webcam @ Swim Cafe, Bar & Restaurant",
     "city": "Brighton",
@@ -3754,19 +3871,6 @@
     "player": "youtube",
     "youtubeVideoId": "2eQlFsurl-s",
     "provider": "Beach Life Cams",
-    "timeZone": "Europe/London"
-  },
-  {
-    "id": "yt-8HOmVCLZszY",
-    "name": "Palisades Tahoe LIVE Cam | Lake Tahoe Snow, Ski Slopes & Mountain Views",
-    "city": "Brighton",
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "latitude": 39.19061,
-    "longitude": -120.24839,
-    "player": "youtube",
-    "youtubeVideoId": "8HOmVCLZszY",
-    "provider": "Ozolio Live",
     "timeZone": "Europe/London"
   },
   {
@@ -3809,7 +3913,7 @@
     "timeZone": "Europe/London"
   },
   {
-    "id": "yt-J4t70XCZyZ0",
+    "id": "yt-piJrk8M5MJk",
     "name": "UK LIVE 24/7 | Cities, Coastlines & Countryside | United Kingdom Live Cams",
     "city": "Edinburgh",
     "country": "United Kingdom",
@@ -3817,7 +3921,7 @@
     "latitude": 55.953,
     "longitude": -3.189,
     "player": "youtube",
-    "youtubeVideoId": "J4t70XCZyZ0",
+    "youtubeVideoId": "piJrk8M5MJk",
     "provider": "World Live Cam 24",
     "timeZone": "Europe/London"
   },
@@ -3835,15 +3939,15 @@
     "timeZone": "Europe/London"
   },
   {
-    "id": "yt-9dVIYvSpT64",
-    "name": "Heathrow Airport Live - STRONG CROSSWIND Wednesday 16th December 2026",
+    "id": "yt-Cavf9Usieww",
+    "name": "Heathrow Airport Live - Thursday 17th December 2026",
     "city": "London",
     "country": "United Kingdom",
     "countryCode": "GB",
-    "latitude": 51.46799,
-    "longitude": -0.45505,
+    "latitude": 51.507,
+    "longitude": -0.128,
     "player": "youtube",
-    "youtubeVideoId": "9dVIYvSpT64",
+    "youtubeVideoId": "Cavf9Usieww",
     "provider": "Flight Focus 365",
     "timeZone": "Europe/London"
   },
@@ -3858,6 +3962,19 @@
     "player": "youtube",
     "youtubeVideoId": "SgvpyjQX_HM",
     "provider": "Flightradar24",
+    "timeZone": "Europe/London"
+  },
+  {
+    "id": "yt-vCMwqUQ0QMA",
+    "name": "LIVE 24/7 Heathrow Airport Action Runways 27L & 27R | LIVE Plane Spotting with A",
+    "city": "London",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "latitude": 51.507,
+    "longitude": -0.128,
+    "player": "youtube",
+    "youtubeVideoId": "vCMwqUQ0QMA",
+    "provider": "Cornell Kawall",
     "timeZone": "Europe/London"
   },
   {
@@ -4485,15 +4602,15 @@
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-OUB8NDFSmFI",
-    "name": "San Diego Shelter Island Live Web Cam 4K",
+    "id": "yt-edz0ux7JClE",
+    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 32.71943,
-    "longitude": -117.22042,
+    "latitude": 32.71574,
+    "longitude": -117.16108,
     "player": "youtube",
-    "youtubeVideoId": "OUB8NDFSmFI",
+    "youtubeVideoId": "edz0ux7JClE",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
@@ -4797,16 +4914,16 @@
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-4IxmhpXr8QI",
-    "name": "Pacifica Pier and Beach, Pacifica CA 4k Live",
+    "id": "yt-8HOmVCLZszY",
+    "name": "Palisades Tahoe LIVE Cam | Lake Tahoe Snow, Ski Slopes & Mountain Views",
     "city": "San Francisco",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 37.775,
-    "longitude": -122.419,
+    "latitude": 39.19061,
+    "longitude": -120.24839,
     "player": "youtube",
-    "youtubeVideoId": "4IxmhpXr8QI",
-    "provider": "Chamberlin Nature",
+    "youtubeVideoId": "8HOmVCLZszY",
+    "provider": "Ozolio Live",
     "timeZone": "America/Los_Angeles"
   },
   {
