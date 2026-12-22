@@ -546,6 +546,19 @@
     "timeZone": "America/Edmonton"
   },
   {
+    "id": "yt-q0V9PZ7wBDE",
+    "name": "Rock Isle Lake Cam",
+    "city": "Banff",
+    "country": "Canada",
+    "countryCode": "CA",
+    "latitude": 51.178,
+    "longitude": -115.571,
+    "player": "youtube",
+    "youtubeVideoId": "q0V9PZ7wBDE",
+    "provider": "Banff Sunshine Village",
+    "timeZone": "America/Edmonton"
+  },
+  {
     "id": "yt-MoqbQfOSTF8",
     "name": "Standish and Strawberry",
     "city": "Banff",
@@ -975,6 +988,19 @@
     "timeZone": "Europe/Helsinki"
   },
   {
+    "id": "yt-CvOB-Is_yYU",
+    "name": "Port of Helsinki - South Harbour Live (Live Camera Axis Q6155-E)",
+    "city": "Helsinki",
+    "country": "Finland",
+    "countryCode": "FI",
+    "latitude": 60.17,
+    "longitude": 24.938,
+    "player": "youtube",
+    "youtubeVideoId": "CvOB-Is_yYU",
+    "provider": "Port of Helsinki",
+    "timeZone": "Europe/Helsinki"
+  },
+  {
     "id": "yt-JnJhFYhIjFs",
     "name": "Port of Helsinki - West harbour - north cam",
     "city": "Helsinki",
@@ -1327,7 +1353,7 @@
   },
   {
     "id": "yt-ixRJqhC_65s",
-    "name": "Hong Kong Airport Live - 21 December 2026",
+    "name": "LA 2028 Livery live at Hong Kong Airport - 22 December 2026",
     "city": "Hong Kong",
     "country": "Hong Kong",
     "countryCode": "HK",
@@ -1336,19 +1362,6 @@
     "player": "youtube",
     "youtubeVideoId": "ixRJqhC_65s",
     "provider": "Hong Kong Airport Live Cam",
-    "timeZone": "Asia/Hong_Kong"
-  },
-  {
-    "id": "yt-xqh0NLwHwgg",
-    "name": "Hong Kong live camera",
-    "city": "Hong Kong",
-    "country": "Hong Kong",
-    "countryCode": "HK",
-    "latitude": 22.32,
-    "longitude": 114.169,
-    "player": "youtube",
-    "youtubeVideoId": "xqh0NLwHwgg",
-    "provider": "Hong Kong live camera",
     "timeZone": "Asia/Hong_Kong"
   },
   {
@@ -1413,46 +1426,20 @@
     "longitude": 115.189,
     "player": "youtube",
     "youtubeVideoId": "_DgTrpyva_o",
-    "provider": "World Live Cam 24",
+    "provider": "Drift_Live24",
     "timeZone": "Asia/Makassar"
   },
   {
-    "id": "yt-ct7IRmzDggk",
-    "name": "San Diego Shelter Island (N) Live Web Cam",
+    "id": "yt-di-4DCblWq4",
+    "name": "八里左岸即時影像 Bali Left Bank Live Camera | 新北觀光即時影像",
     "city": "Bali",
     "country": "Indonesia",
     "countryCode": "ID",
-    "latitude": 32.71943,
-    "longitude": -117.22042,
+    "latitude": 25.16166,
+    "longitude": 121.42928,
     "player": "youtube",
-    "youtubeVideoId": "ct7IRmzDggk",
-    "provider": "San Diego Web Cam",
-    "timeZone": "Asia/Makassar"
-  },
-  {
-    "id": "yt-OUB8NDFSmFI",
-    "name": "San Diego Shelter Island Live Web Cam 4K",
-    "city": "Bali",
-    "country": "Indonesia",
-    "countryCode": "ID",
-    "latitude": 32.71943,
-    "longitude": -117.22042,
-    "player": "youtube",
-    "youtubeVideoId": "OUB8NDFSmFI",
-    "provider": "San Diego Web Cam",
-    "timeZone": "Asia/Makassar"
-  },
-  {
-    "id": "yt-cvP_F-c2Upw",
-    "name": "The Rooftop Bar | Oceanside, CA | San Diego Web Cam",
-    "city": "Bali",
-    "country": "Indonesia",
-    "countryCode": "ID",
-    "latitude": 33.19457,
-    "longitude": -117.38279,
-    "player": "youtube",
-    "youtubeVideoId": "cvP_F-c2Upw",
-    "provider": "San Diego Web Cam",
+    "youtubeVideoId": "di-4DCblWq4",
+    "provider": "新北旅客 New Taipei Tour",
     "timeZone": "Asia/Makassar"
   },
   {
@@ -1534,19 +1521,6 @@
     "timeZone": "Europe/Dublin"
   },
   {
-    "id": "yt-Iu5zg5iqVmw",
-    "name": "LIVE NOW: St Ives Harbour Live Cam | Cornwall, England | Beautiful Cornwall Coas",
-    "city": "Dublin",
-    "country": "Ireland",
-    "countryCode": "IE",
-    "latitude": 50.20839,
-    "longitude": -5.49089,
-    "player": "youtube",
-    "youtubeVideoId": "Iu5zg5iqVmw",
-    "provider": "Ozolio Plus",
-    "timeZone": "Europe/Dublin"
-  },
-  {
     "id": "yt-L9ZF139ihQ8",
     "name": "Live Camera from the Royal Oak Saundersfoot, Pembrokeshire",
     "city": "Dublin",
@@ -1557,6 +1531,19 @@
     "player": "youtube",
     "youtubeVideoId": "L9ZF139ihQ8",
     "provider": "Royal Oak Saundersfoot Village Cam",
+    "timeZone": "Europe/Dublin"
+  },
+  {
+    "id": "yt-Iu5zg5iqVmw",
+    "name": "St Ives Harbour Live Cam | Cornwall, England | Beautiful Cornwall Coast & Harbou",
+    "city": "Dublin",
+    "country": "Ireland",
+    "countryCode": "IE",
+    "latitude": 50.20839,
+    "longitude": -5.49089,
+    "player": "youtube",
+    "youtubeVideoId": "Iu5zg5iqVmw",
+    "provider": "Ozolio Plus",
     "timeZone": "Europe/Dublin"
   },
   {
@@ -1583,6 +1570,19 @@
     "player": "youtube",
     "youtubeVideoId": "XiEHlD9viro",
     "provider": "Charter Wildlife Cams",
+    "timeZone": "Asia/Jerusalem"
+  },
+  {
+    "id": "yt-FO9qGPwb1_Q",
+    "name": "LIVE Tokyo & Tallinn 24/7 | Peaceful City Live Cams for Relaxing",
+    "city": "Jerusalem",
+    "country": "Israel",
+    "countryCode": "IL",
+    "latitude": 31.778,
+    "longitude": 35.235,
+    "player": "youtube",
+    "youtubeVideoId": "FO9qGPwb1_Q",
+    "provider": "Peaceful World Live",
     "timeZone": "Asia/Jerusalem"
   },
   {
@@ -2379,7 +2379,7 @@
     "timeZone": "Africa/Windhoek"
   },
   {
-    "id": "yt-DAhE10jJbk8",
+    "id": "yt-9826NRNeoa0",
     "name": "KATHMANDU LIVE CAM 🇳🇵 | NEPAL'S CAPITAL CITY LIVE | WEBCAM NEPAL",
     "city": "Kathmandu",
     "country": "Nepal",
@@ -2387,7 +2387,7 @@
     "latitude": 27.717,
     "longitude": 85.324,
     "player": "youtube",
-    "youtubeVideoId": "DAhE10jJbk8",
+    "youtubeVideoId": "9826NRNeoa0",
     "provider": "\tWEBCAM NEPAL – PLACES",
     "timeZone": "Asia/Kathmandu"
   },
@@ -2808,19 +2808,6 @@
     "timeZone": "Asia/Manila"
   },
   {
-    "id": "yt-6Vgf09s_O9I",
-    "name": "Warszawa na żywo 🇵🇱 | Warsaw LIVE – panorama i Stadion Narodowy / City Skyline &",
-    "city": "Warsaw",
-    "country": "Poland",
-    "countryCode": "PL",
-    "latitude": 52.23,
-    "longitude": 21.012,
-    "player": "youtube",
-    "youtubeVideoId": "6Vgf09s_O9I",
-    "provider": "Warsaw Livestream",
-    "timeZone": "Europe/Warsaw"
-  },
-  {
     "id": "yt-tKIgNtEgLN0",
     "name": "I love Lx Live Stream",
     "city": "Lisbon",
@@ -3146,6 +3133,19 @@
     "timeZone": "Asia/Seoul"
   },
   {
+    "id": "yt-XoSWz6DyN-8",
+    "name": "LIVE 4K Hongdae Seoul Street Cam 24/7 | Relaxing View for Work & Study | 홍대 라이브",
+    "city": "Seoul",
+    "country": "South Korea",
+    "countryCode": "KR",
+    "latitude": 37.567,
+    "longitude": 126.978,
+    "player": "youtube",
+    "youtubeVideoId": "XoSWz6DyN-8",
+    "provider": "홍대라이브 - Hongdae Live view",
+    "timeZone": "Asia/Seoul"
+  },
+  {
     "id": "yt-1GBt_oCDqko",
     "name": "[4K] 서울 동대문 라이브 SEOUL DDP LIVE CAMERA CITYPOP",
     "city": "Seoul",
@@ -3156,19 +3156,6 @@
     "player": "youtube",
     "youtubeVideoId": "1GBt_oCDqko",
     "provider": "DDP Live Seoul",
-    "timeZone": "Asia/Seoul"
-  },
-  {
-    "id": "yt-7XzfKy8CzdY",
-    "name": "【LIVE】東京ドームシティ公式ライブカメラ Tokyo Dome City, Japan - Live Camera 24/7",
-    "city": "Seoul",
-    "country": "South Korea",
-    "countryCode": "KR",
-    "latitude": 35.70534,
-    "longitude": 139.75211,
-    "player": "youtube",
-    "youtubeVideoId": "7XzfKy8CzdY",
-    "provider": "東京ドームシティ",
     "timeZone": "Asia/Seoul"
   },
   {
@@ -3286,6 +3273,19 @@
     "player": "youtube",
     "youtubeVideoId": "wPwlfMNtWWo",
     "provider": "SEOBirdLife DIRECTO3",
+    "timeZone": "Europe/Madrid"
+  },
+  {
+    "id": "yt-9n-wChLh0-4",
+    "name": "LIVE 24/7 Spanish Family Kitchen Cam · Madrid, Spain | Real Life, No Script · Sl",
+    "city": "Madrid",
+    "country": "Spain",
+    "countryCode": "ES",
+    "latitude": 40.417,
+    "longitude": -3.704,
+    "player": "youtube",
+    "youtubeVideoId": "9n-wChLh0-4",
+    "provider": "The Family M&M",
     "timeZone": "Europe/Madrid"
   },
   {
@@ -3575,16 +3575,29 @@
     "timeZone": "Asia/Bangkok"
   },
   {
-    "id": "yt-ErHJBXTmm2Q",
-    "name": "【24Ｈ：LIVE】東京 新宿 歌舞伎町 交差点 ライブカメラ / Tokyo Shinjuku Kabukicho Live Camera【テイケイ屋上カメラ",
+    "id": "yt-fZ1SG5FMhY0",
+    "name": "THAILAND LIVE 24/7 | Bangkok, Phuket, Chiang Mai | ไทยไลฟ์สด",
     "city": "Bangkok",
     "country": "Thailand",
     "countryCode": "TH",
-    "latitude": 35.69608,
-    "longitude": 139.70263,
+    "latitude": 13.756,
+    "longitude": 100.502,
     "player": "youtube",
-    "youtubeVideoId": "ErHJBXTmm2Q",
-    "provider": "テイケイ公式チャンネル",
+    "youtubeVideoId": "fZ1SG5FMhY0",
+    "provider": "Drift_Live24",
+    "timeZone": "Asia/Bangkok"
+  },
+  {
+    "id": "yt-1dItK3qeoC0",
+    "name": "How Is Pattaya Today? 🇹🇭 Walking Along Pattaya Beach Road | Thailand's Real Stre",
+    "city": "Pattaya",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "latitude": 12.927,
+    "longitude": 100.877,
+    "player": "youtube",
+    "youtubeVideoId": "1dItK3qeoC0",
+    "provider": "Thai Street Life 4K",
     "timeZone": "Asia/Bangkok"
   },
   {
@@ -3731,6 +3744,32 @@
     "timeZone": "Europe/Istanbul"
   },
   {
+    "id": "yt-mrSFjdir0cM",
+    "name": "Istanbul:Galata & Kız Kulesi Live Stream Istanbul #Bosphorus #Istanbul #boğaz #l",
+    "city": "Istanbul",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "latitude": 41.008,
+    "longitude": 28.978,
+    "player": "youtube",
+    "youtubeVideoId": "mrSFjdir0cM",
+    "provider": "Istanbul: Golden Horn Live: Galata & Kız Kulesi ",
+    "timeZone": "Europe/Istanbul"
+  },
+  {
+    "id": "yt-ZjfFGJlkjmE",
+    "name": "Webcam Grote Markt - Groningen",
+    "city": "Istanbul",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "latitude": 53.21863,
+    "longitude": 6.56827,
+    "player": "youtube",
+    "youtubeVideoId": "ZjfFGJlkjmE",
+    "provider": "Bouwwebcam - live stream & timelapse video",
+    "timeZone": "Europe/Istanbul"
+  },
+  {
     "id": "yt-fKgK_p9ruYM",
     "name": "iGA Istanbul Airport | Camera 1 LIVE",
     "city": "Istanbul",
@@ -3755,6 +3794,32 @@
     "youtubeVideoId": "6EUXe2Wn01A",
     "provider": "Istanbul Airport TV",
     "timeZone": "Europe/Istanbul"
+  },
+  {
+    "id": "yt-VV0soGIgfOQ",
+    "name": "24/7 Live Cams: Ukraine – Russia Conflict",
+    "city": "Kyiv",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "latitude": 50.45,
+    "longitude": 30.524,
+    "player": "youtube",
+    "youtubeVideoId": "VV0soGIgfOQ",
+    "provider": "Live Perspectives",
+    "timeZone": "Europe/Kyiv"
+  },
+  {
+    "id": "yt-csNiIq4363U",
+    "name": "UKRAINE LIVE NOW Real-Time Cameras Kyiv, Kharkiv, Odesa, Zaporizhzhia, Donetsk a",
+    "city": "Kyiv",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "latitude": 50.45,
+    "longitude": 30.524,
+    "player": "youtube",
+    "youtubeVideoId": "csNiIq4363U",
+    "provider": "Aurelian Mocanu",
+    "timeZone": "Europe/Kyiv"
   },
   {
     "id": "yt-e2gC37ILQmk",
@@ -3909,7 +3974,7 @@
     "longitude": -3.189,
     "player": "youtube",
     "youtubeVideoId": "lyROWpLIBEY",
-    "provider": "World Live Cam 24",
+    "provider": "Drift_Live24",
     "timeZone": "Europe/London"
   },
   {
@@ -3926,19 +3991,6 @@
     "timeZone": "Europe/London"
   },
   {
-    "id": "yt-0wtt0e75OXc",
-    "name": "Heathrow Airport Live - Monday 21st December 2026",
-    "city": "London",
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "latitude": 51.46799,
-    "longitude": -0.45505,
-    "player": "youtube",
-    "youtubeVideoId": "0wtt0e75OXc",
-    "provider": "Flight Focus 365",
-    "timeZone": "Europe/London"
-  },
-  {
     "id": "yt-vCMwqUQ0QMA",
     "name": "LIVE 24/7 Heathrow Airport Action Runways 27L & 27R | LIVE Plane Spotting with A",
     "city": "London",
@@ -3949,19 +4001,6 @@
     "player": "youtube",
     "youtubeVideoId": "vCMwqUQ0QMA",
     "provider": "Cornell Kawall",
-    "timeZone": "Europe/London"
-  },
-  {
-    "id": "yt-OK_GKcYNRmE",
-    "name": "LIVE Notting Hill Gate Station - London 4K Webcam",
-    "city": "London",
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "latitude": 51.507,
-    "longitude": -0.128,
-    "player": "youtube",
-    "youtubeVideoId": "OK_GKcYNRmE",
-    "provider": "Notting Hill Gate Cam",
     "timeZone": "Europe/London"
   },
   {
@@ -4095,19 +4134,6 @@
     "timeZone": "America/Anchorage"
   },
   {
-    "id": "yt-RLIRtD89O7g",
-    "name": "Marginal Way Ogunquit Maine Live View",
-    "city": "Anchorage",
-    "country": "United States",
-    "countryCode": "US",
-    "latitude": 43.24684,
-    "longitude": -70.59862,
-    "player": "youtube",
-    "youtubeVideoId": "RLIRtD89O7g",
-    "provider": "Marginal Way Preservation Fund",
-    "timeZone": "America/Anchorage"
-  },
-  {
     "id": "yt-JhzmoVE_Xag",
     "name": "York Beach, Maine US - Anchorage Inn, Live Cam 1 - Ocean, Surf - Relax",
     "city": "Anchorage",
@@ -4199,16 +4225,16 @@
     "timeZone": "America/New_York"
   },
   {
-    "id": "yt-sPa16xGC2yI",
-    "name": "Live Outdoor Ice Skating from Portsmouth, New Hampshire - Strawbery Banke",
+    "id": "yt-RLIRtD89O7g",
+    "name": "Marginal Way Ogunquit Maine Live View",
     "city": "Boston",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 42.36,
-    "longitude": -71.059,
+    "latitude": 43.24684,
+    "longitude": -70.59862,
     "player": "youtube",
-    "youtubeVideoId": "sPa16xGC2yI",
-    "provider": "Boston and Maine Live",
+    "youtubeVideoId": "RLIRtD89O7g",
+    "provider": "Marginal Way Preservation Fund",
     "timeZone": "America/New_York"
   },
   {
@@ -4290,32 +4316,6 @@
     "timeZone": "America/Chicago"
   },
   {
-    "id": "yt-kCPppYpcY_s",
-    "name": "LIVE NOW: Park Shore Waikiki Hotel Live Cam | Waikiki Beach, Honolulu",
-    "city": "Honolulu",
-    "country": "United States",
-    "countryCode": "US",
-    "latitude": 21.27183,
-    "longitude": -157.82234,
-    "player": "youtube",
-    "youtubeVideoId": "kCPppYpcY_s",
-    "provider": "Ozolio Plus",
-    "timeZone": "Pacific/Honolulu"
-  },
-  {
-    "id": "yt-mrUciA_XZxA",
-    "name": "LIVE NOW: Wailea Beach LIVE Cam | Wailea Beach Resort – Marriott, Maui, Hawaii",
-    "city": "Honolulu",
-    "country": "United States",
-    "countryCode": "US",
-    "latitude": 20.68789,
-    "longitude": -156.4428,
-    "player": "youtube",
-    "youtubeVideoId": "mrUciA_XZxA",
-    "provider": "Ozolio Plus",
-    "timeZone": "Pacific/Honolulu"
-  },
-  {
     "id": "yt-YXji6UQ0bwY",
     "name": "Live From Sheraton Maui Resort & Spa | Maui Beach Webcam | Kaanapali Beach Hawai",
     "city": "Honolulu",
@@ -4365,6 +4365,32 @@
     "player": "youtube",
     "youtubeVideoId": "d-Gbk7dbMws",
     "provider": "World Scenery 4K",
+    "timeZone": "Pacific/Honolulu"
+  },
+  {
+    "id": "yt-kCPppYpcY_s",
+    "name": "Park Shore Waikiki Hotel Live Cam | Waikiki Beach, Honolulu",
+    "city": "Honolulu",
+    "country": "United States",
+    "countryCode": "US",
+    "latitude": 21.27183,
+    "longitude": -157.82234,
+    "player": "youtube",
+    "youtubeVideoId": "kCPppYpcY_s",
+    "provider": "Ozolio Plus",
+    "timeZone": "Pacific/Honolulu"
+  },
+  {
+    "id": "yt-mrUciA_XZxA",
+    "name": "Wailea Beach LIVE Cam | Wailea Beach Resort – Marriott, Maui, Hawaii",
+    "city": "Honolulu",
+    "country": "United States",
+    "countryCode": "US",
+    "latitude": 20.68789,
+    "longitude": -156.4428,
+    "player": "youtube",
+    "youtubeVideoId": "mrUciA_XZxA",
+    "provider": "Ozolio Plus",
     "timeZone": "Pacific/Honolulu"
   },
   {
@@ -4563,41 +4589,41 @@
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-fc58f5x18-w",
-    "name": "San Diego Harbor Island (S) Live Web Cam 4K",
+    "id": "yt-ct7IRmzDggk",
+    "name": "San Diego Shelter Island (N) Live Web Cam",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 32.72416,
-    "longitude": -117.21308,
+    "latitude": 32.71943,
+    "longitude": -117.22042,
     "player": "youtube",
-    "youtubeVideoId": "fc58f5x18-w",
+    "youtubeVideoId": "ct7IRmzDggk",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-iaBfYxbmwXA",
-    "name": "San Diego Harbor Island Live Web Cam 4K",
+    "id": "yt-OUB8NDFSmFI",
+    "name": "San Diego Shelter Island Live Web Cam 4K",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 32.72416,
-    "longitude": -117.21308,
+    "latitude": 32.71943,
+    "longitude": -117.22042,
     "player": "youtube",
-    "youtubeVideoId": "iaBfYxbmwXA",
+    "youtubeVideoId": "OUB8NDFSmFI",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-edz0ux7JClE",
-    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
+    "id": "yt-cvP_F-c2Upw",
+    "name": "The Rooftop Bar | Oceanside, CA | San Diego Web Cam",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 32.71574,
-    "longitude": -117.16108,
+    "latitude": 33.19457,
+    "longitude": -117.38279,
     "player": "youtube",
-    "youtubeVideoId": "edz0ux7JClE",
+    "youtubeVideoId": "cvP_F-c2Upw",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
@@ -5002,6 +5028,19 @@
     "player": "youtube",
     "youtubeVideoId": "WEhuDqlxHmM",
     "provider": "Twiddy & Company Vacation Rentals",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "yt-DKpD6rCgU_I",
+    "name": "Mount Washington Cog Railway Live Webcam",
+    "city": "Washington",
+    "country": "United States",
+    "countryCode": "US",
+    "latitude": 38.895,
+    "longitude": -77.036,
+    "player": "youtube",
+    "youtubeVideoId": "DKpD6rCgU_I",
+    "provider": "Mount Washington Cog Railway",
     "timeZone": "America/New_York"
   },
   {
