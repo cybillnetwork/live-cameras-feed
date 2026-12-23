@@ -390,32 +390,6 @@
     "timeZone": "America/Sao_Paulo"
   },
   {
-    "id": "yt-mWJXvFSirAc",
-    "name": "Rio de Janeiro Cam - Copacabana Posto 3",
-    "city": "Rio de Janeiro",
-    "country": "Brazil",
-    "countryCode": "BR",
-    "latitude": -22.907,
-    "longitude": -43.173,
-    "player": "youtube",
-    "youtubeVideoId": "mWJXvFSirAc",
-    "provider": "Homes in Rio",
-    "timeZone": "America/Sao_Paulo"
-  },
-  {
-    "id": "yt-A9Ztonz1Lgs",
-    "name": "Webcam Rio de Janeiro Copacabana Posto 6",
-    "city": "Rio de Janeiro",
-    "country": "Brazil",
-    "countryCode": "BR",
-    "latitude": -22.907,
-    "longitude": -43.173,
-    "player": "youtube",
-    "youtubeVideoId": "A9Ztonz1Lgs",
-    "provider": "Homes in Rio",
-    "timeZone": "America/Sao_Paulo"
-  },
-  {
     "id": "yt-MGIsnMzCR7w",
     "name": "Estação Ferroviária 1 em Santa Fé do Sul - SP",
     "city": "São Paulo",
@@ -845,6 +819,32 @@
     "timeZone": "America/Santiago"
   },
   {
+    "id": "yt-GKZcU2yo1TE",
+    "name": "Ledrium - Costanera Center, Sanhattan, Santiago, Chile, live cam, en vivo, en di",
+    "city": "Santiago",
+    "country": "Chile",
+    "countryCode": "CL",
+    "latitude": -33.449,
+    "longitude": -70.669,
+    "player": "youtube",
+    "youtubeVideoId": "GKZcU2yo1TE",
+    "provider": "Ledrium",
+    "timeZone": "America/Santiago"
+  },
+  {
+    "id": "yt-edz0ux7JClE",
+    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
+    "city": "Santiago",
+    "country": "Chile",
+    "countryCode": "CL",
+    "latitude": 32.71574,
+    "longitude": -117.16108,
+    "player": "youtube",
+    "youtubeVideoId": "edz0ux7JClE",
+    "provider": "San Diego Web Cam",
+    "timeZone": "America/Santiago"
+  },
+  {
     "id": "yt-0ImA9IcyQwA",
     "name": "Klein Curaçao | Mermaid Boat Trips | LIVE Cam",
     "city": "Bogotá",
@@ -1027,6 +1027,19 @@
     "timeZone": "Europe/Helsinki"
   },
   {
+    "id": "yt-NZtRhiUtoGQ",
+    "name": "Reindeer Cam LIVE 24/7 *AD FREE* @ Salla Wilderness Park in Finnish Lapland",
+    "city": "Helsinki",
+    "country": "Finland",
+    "countryCode": "FI",
+    "latitude": 60.17,
+    "longitude": 24.938,
+    "player": "youtube",
+    "youtubeVideoId": "NZtRhiUtoGQ",
+    "provider": "Nature by Studio Helsinki",
+    "timeZone": "Europe/Helsinki"
+  },
+  {
     "id": "yt-oNpNy2UPP5Q",
     "name": "Chamonix Cripple Creek Cam",
     "city": "Chamonix",
@@ -1054,7 +1067,7 @@
   },
   {
     "id": "yt-9EZWvHjok0U",
-    "name": "Watch & Track Santa Live 2026 (Nice List)",
+    "name": "Watch & Track Santa LIVE 2026 (Nice List)",
     "city": "Nice",
     "country": "France",
     "countryCode": "FR",
@@ -1352,16 +1365,16 @@
     "timeZone": "Europe/Athens"
   },
   {
-    "id": "yt-ixRJqhC_65s",
-    "name": "LA 2028 Livery live at Hong Kong Airport - 22 December 2026",
+    "id": "yt-MFn_hHtEjzQ",
+    "name": "Hong Kong live camera",
     "city": "Hong Kong",
     "country": "Hong Kong",
     "countryCode": "HK",
     "latitude": 22.32,
     "longitude": 114.169,
     "player": "youtube",
-    "youtubeVideoId": "ixRJqhC_65s",
-    "provider": "Hong Kong Airport Live Cam",
+    "youtubeVideoId": "MFn_hHtEjzQ",
+    "provider": "Hong Kong live camera",
     "timeZone": "Asia/Hong_Kong"
   },
   {
@@ -1430,16 +1443,29 @@
     "timeZone": "Asia/Makassar"
   },
   {
-    "id": "yt-di-4DCblWq4",
-    "name": "八里左岸即時影像 Bali Left Bank Live Camera | 新北觀光即時影像",
+    "id": "yt-fc58f5x18-w",
+    "name": "San Diego Harbor Island (S) Live Web Cam 4K",
     "city": "Bali",
     "country": "Indonesia",
     "countryCode": "ID",
-    "latitude": 25.16166,
-    "longitude": 121.42928,
+    "latitude": 32.72416,
+    "longitude": -117.21308,
     "player": "youtube",
-    "youtubeVideoId": "di-4DCblWq4",
-    "provider": "新北旅客 New Taipei Tour",
+    "youtubeVideoId": "fc58f5x18-w",
+    "provider": "San Diego Web Cam",
+    "timeZone": "Asia/Makassar"
+  },
+  {
+    "id": "yt-iaBfYxbmwXA",
+    "name": "San Diego Harbor Island Live Web Cam 4K",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": 32.72416,
+    "longitude": -117.21308,
+    "player": "youtube",
+    "youtubeVideoId": "iaBfYxbmwXA",
+    "provider": "San Diego Web Cam",
     "timeZone": "Asia/Makassar"
   },
   {
@@ -2379,19 +2405,6 @@
     "timeZone": "Africa/Windhoek"
   },
   {
-    "id": "yt-9826NRNeoa0",
-    "name": "KATHMANDU LIVE CAM 🇳🇵 | NEPAL'S CAPITAL CITY LIVE | WEBCAM NEPAL",
-    "city": "Kathmandu",
-    "country": "Nepal",
-    "countryCode": "NP",
-    "latitude": 27.717,
-    "longitude": 85.324,
-    "player": "youtube",
-    "youtubeVideoId": "9826NRNeoa0",
-    "provider": "\tWEBCAM NEPAL – PLACES",
-    "timeZone": "Asia/Kathmandu"
-  },
-  {
     "id": "yt-1phWWCgzXgM",
     "name": "Amsterdam - Stationseiland - Centraal station (4G mobile connection)",
     "city": "Amsterdam",
@@ -2808,6 +2821,19 @@
     "timeZone": "Asia/Manila"
   },
   {
+    "id": "yt-86oYJvSJTgM",
+    "name": "Warszawa na żywo 🇵🇱 | Warsaw LIVE – panorama i Stadion Narodowy / City Skyline &",
+    "city": "Warsaw",
+    "country": "Poland",
+    "countryCode": "PL",
+    "latitude": 52.23,
+    "longitude": 21.012,
+    "player": "youtube",
+    "youtubeVideoId": "86oYJvSJTgM",
+    "provider": "Warsaw Livestream",
+    "timeZone": "Europe/Warsaw"
+  },
+  {
     "id": "yt-tKIgNtEgLN0",
     "name": "I love Lx Live Stream",
     "city": "Lisbon",
@@ -2818,6 +2844,19 @@
     "player": "youtube",
     "youtubeVideoId": "tKIgNtEgLN0",
     "provider": "I love Lx",
+    "timeZone": "Europe/Lisbon"
+  },
+  {
+    "id": "yt-u57ySoluRVA",
+    "name": "LIVE 24/7 Lisbon Airport Live Cam 23.12.2026 • Plane Spotting • Direto Aeroporto",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "countryCode": "PT",
+    "latitude": 38.722,
+    "longitude": -9.139,
+    "player": "youtube",
+    "youtubeVideoId": "u57ySoluRVA",
+    "provider": "AVIAÇÃO TV",
     "timeZone": "Europe/Lisbon"
   },
   {
@@ -3276,15 +3315,15 @@
     "timeZone": "Europe/Madrid"
   },
   {
-    "id": "yt-9n-wChLh0-4",
-    "name": "LIVE 24/7 Spanish Family Kitchen Cam · Madrid, Spain | Real Life, No Script · Sl",
+    "id": "yt-nOsSK2zVmbw",
+    "name": "LIVE 24/7 Home Office & Game Room Cam · Madrid, Spain | Real Family Life · Slow",
     "city": "Madrid",
     "country": "Spain",
     "countryCode": "ES",
     "latitude": 40.417,
     "longitude": -3.704,
     "player": "youtube",
-    "youtubeVideoId": "9n-wChLh0-4",
+    "youtubeVideoId": "nOsSK2zVmbw",
     "provider": "The Family M&M",
     "timeZone": "Europe/Madrid"
   },
@@ -3497,16 +3536,16 @@
     "timeZone": "Asia/Taipei"
   },
   {
-    "id": "yt-z_fY1pj1VBw",
-    "name": "【Taipei Live Cam】象山看台北 - 4K即時影像 | Overlooking Taipei at the top of Xiangshan | 象",
+    "id": "yt-di-4DCblWq4",
+    "name": "八里左岸即時影像 Bali Left Bank Live Camera | 新北觀光即時影像",
     "city": "Taipei",
     "country": "Taiwan",
     "countryCode": "TW",
-    "latitude": 25.03296,
-    "longitude": 121.56543,
+    "latitude": 25.16166,
+    "longitude": 121.42928,
     "player": "youtube",
-    "youtubeVideoId": "z_fY1pj1VBw",
-    "provider": "Taipei Travel Live Cam  台北觀光即時影像 ",
+    "youtubeVideoId": "di-4DCblWq4",
+    "provider": "新北旅客 New Taipei Tour",
     "timeZone": "Asia/Taipei"
   },
   {
@@ -3601,6 +3640,19 @@
     "timeZone": "Asia/Bangkok"
   },
   {
+    "id": "yt-Tj6irIQP9OU",
+    "name": "How Is Thailand Now? 🇹🇭 Pattaya Beach Road Walking Tour | Beautiful Seaside Walk",
+    "city": "Pattaya",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "latitude": 12.927,
+    "longitude": 100.877,
+    "player": "youtube",
+    "youtubeVideoId": "Tj6irIQP9OU",
+    "provider": "Thai Street Life 4K",
+    "timeZone": "Asia/Bangkok"
+  },
+  {
     "id": "yt-OkQ0utdxwBY",
     "name": "Live Bangkok tour Walking tour Bangkok Hot places ‍ Night walks in Thailand 방콕 태",
     "city": "Pattaya",
@@ -3611,19 +3663,6 @@
     "player": "youtube",
     "youtubeVideoId": "OkQ0utdxwBY",
     "provider": "Watchers Club",
-    "timeZone": "Asia/Bangkok"
-  },
-  {
-    "id": "yt-Yz0XRnXS268",
-    "name": "SOUTH PATTAYA LIVE CAM",
-    "city": "Pattaya",
-    "country": "Thailand",
-    "countryCode": "TH",
-    "latitude": 12.927,
-    "longitude": 100.877,
-    "player": "youtube",
-    "youtubeVideoId": "Yz0XRnXS268",
-    "provider": "SOUTH PATTAYA LIVE CAM",
     "timeZone": "Asia/Bangkok"
   },
   {
@@ -3757,19 +3796,6 @@
     "timeZone": "Europe/Istanbul"
   },
   {
-    "id": "yt-ZjfFGJlkjmE",
-    "name": "Webcam Grote Markt - Groningen",
-    "city": "Istanbul",
-    "country": "Türkiye",
-    "countryCode": "TR",
-    "latitude": 53.21863,
-    "longitude": 6.56827,
-    "player": "youtube",
-    "youtubeVideoId": "ZjfFGJlkjmE",
-    "provider": "Bouwwebcam - live stream & timelapse video",
-    "timeZone": "Europe/Istanbul"
-  },
-  {
     "id": "yt-fKgK_p9ruYM",
     "name": "iGA Istanbul Airport | Camera 1 LIVE",
     "city": "Istanbul",
@@ -3809,7 +3835,7 @@
     "timeZone": "Europe/Kyiv"
   },
   {
-    "id": "yt-csNiIq4363U",
+    "id": "yt-xtWhfucL1ak",
     "name": "UKRAINE LIVE NOW Real-Time Cameras Kyiv, Kharkiv, Odesa, Zaporizhzhia, Donetsk a",
     "city": "Kyiv",
     "country": "Ukraine",
@@ -3817,7 +3843,7 @@
     "latitude": 50.45,
     "longitude": 30.524,
     "player": "youtube",
-    "youtubeVideoId": "csNiIq4363U",
+    "youtubeVideoId": "xtWhfucL1ak",
     "provider": "Aurelian Mocanu",
     "timeZone": "Europe/Kyiv"
   },
@@ -3858,6 +3884,19 @@
     "player": "youtube",
     "youtubeVideoId": "P5TFBzXuOVY",
     "provider": "SkyRadar 24",
+    "timeZone": "Asia/Dubai"
+  },
+  {
+    "id": "yt-6CubQwMoAR8",
+    "name": "Interstellar Tower, JVT Dubai | Live Construction Camera | Mr. Eight Development",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "countryCode": "AE",
+    "latitude": 25.205,
+    "longitude": 55.271,
+    "player": "youtube",
+    "youtubeVideoId": "6CubQwMoAR8",
+    "provider": "Mr. Eight | Branded Residences",
     "timeZone": "Asia/Dubai"
   },
   {
@@ -3991,6 +4030,19 @@
     "timeZone": "Europe/London"
   },
   {
+    "id": "yt-_4H6_e9kY-s",
+    "name": "Heathrow Airport Live - Wednesday 23rd December 2026",
+    "city": "London",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "latitude": 51.46799,
+    "longitude": -0.45505,
+    "player": "youtube",
+    "youtubeVideoId": "_4H6_e9kY-s",
+    "provider": "Flight Focus 365",
+    "timeZone": "Europe/London"
+  },
+  {
     "id": "yt-vCMwqUQ0QMA",
     "name": "LIVE 24/7 Heathrow Airport Action Runways 27L & 27R | LIVE Plane Spotting with A",
     "city": "London",
@@ -4001,6 +4053,32 @@
     "player": "youtube",
     "youtubeVideoId": "vCMwqUQ0QMA",
     "provider": "Cornell Kawall",
+    "timeZone": "Europe/London"
+  },
+  {
+    "id": "yt-JBfaZmbobr8",
+    "name": "LIVE Notting Hill Gate Station - London 4K Webcam",
+    "city": "London",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "latitude": 51.507,
+    "longitude": -0.128,
+    "player": "youtube",
+    "youtubeVideoId": "JBfaZmbobr8",
+    "provider": "Notting Hill Gate Cam",
+    "timeZone": "Europe/London"
+  },
+  {
+    "id": "yt-nGGdIGHLWoo",
+    "name": "LIVE: London Heathrow Airport - The Midweek Show [December 23rd]",
+    "city": "London",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "latitude": 51.507,
+    "longitude": -0.128,
+    "player": "youtube",
+    "youtubeVideoId": "nGGdIGHLWoo",
+    "provider": "BIG JET TV",
     "timeZone": "Europe/London"
   },
   {
