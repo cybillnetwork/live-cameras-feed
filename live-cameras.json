@@ -118,7 +118,7 @@
   },
   {
     "id": "yt-D06cBYJILlI",
-    "name": "Luccombe Coast Camera | Shanklin, Sandown & South Coast | Isle of Wight Webcams",
+    "name": "Luccombe Coast Webcam LIVE | Shanklin & Sandown Bay | Isle of Wight",
     "city": "Gold Coast",
     "country": "Australia",
     "countryCode": "AU",
@@ -131,7 +131,7 @@
   },
   {
     "id": "yt-I0A2zRu1R0Q",
-    "name": "Sandown Camera | Beach & Esplanade | Isle of Wight Webcams UK LIVE",
+    "name": "Sandown Webcam LIVE | Sandown Beach & Esplanade | Isle of Wight",
     "city": "Gold Coast",
     "country": "Australia",
     "countryCode": "AU",
@@ -338,6 +338,19 @@
     "timeZone": "Europe/Brussels"
   },
   {
+    "id": "yt-mM82FGW4TCA",
+    "name": "AO VIVO - RIO DE JANEIRO, COPACABANA, RECREIO, CABO FRIO, PERÓ #rio #praia",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "latitude": -22.907,
+    "longitude": -43.173,
+    "player": "youtube",
+    "youtubeVideoId": "mM82FGW4TCA",
+    "provider": "Transmissao Ao Vivo 24h",
+    "timeZone": "America/Sao_Paulo"
+  },
+  {
     "id": "yt-inTIu0bmtrE",
     "name": "AO VIVO | Relógio / Hora Atual em Brasília / Relógio em Tempo Real / Que Horas S",
     "city": "Rio de Janeiro",
@@ -374,6 +387,19 @@
     "player": "youtube",
     "youtubeVideoId": "kMeohzynHJI",
     "provider": "Itanet",
+    "timeZone": "America/Sao_Paulo"
+  },
+  {
+    "id": "yt-337ZUoRBKeQ",
+    "name": "Itanet ao vivo | Itaperuna • Cristo Redentor • Visão Aeroporto",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "latitude": -22.907,
+    "longitude": -43.173,
+    "player": "youtube",
+    "youtubeVideoId": "337ZUoRBKeQ",
+    "provider": "ITANET - Câmera ao Vivo",
     "timeZone": "America/Sao_Paulo"
   },
   {
@@ -832,16 +858,29 @@
     "timeZone": "America/Santiago"
   },
   {
-    "id": "yt-edz0ux7JClE",
-    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
+    "id": "yt-ZO2eb-uc9Yc",
+    "name": "Ledrium - Luis Thayer Ojeda, Los Leones, Santiago, Chile, Live cam, en vivo, en",
     "city": "Santiago",
     "country": "Chile",
     "countryCode": "CL",
-    "latitude": 32.71574,
-    "longitude": -117.16108,
+    "latitude": -33.449,
+    "longitude": -70.669,
     "player": "youtube",
-    "youtubeVideoId": "edz0ux7JClE",
-    "provider": "San Diego Web Cam",
+    "youtubeVideoId": "ZO2eb-uc9Yc",
+    "provider": "Ledrium",
+    "timeZone": "America/Santiago"
+  },
+  {
+    "id": "yt-S-idVvyEN6g",
+    "name": "Ledrium - Peñalolen Sur, Chile, Live cam, en vivo, en directo",
+    "city": "Santiago",
+    "country": "Chile",
+    "countryCode": "CL",
+    "latitude": -33.449,
+    "longitude": -70.669,
+    "player": "youtube",
+    "youtubeVideoId": "S-idVvyEN6g",
+    "provider": "Ledrium",
     "timeZone": "America/Santiago"
   },
   {
@@ -1053,6 +1092,19 @@
     "timeZone": "Europe/Paris"
   },
   {
+    "id": "yt-pgY-T-SFe00",
+    "name": "Santa LIVE Cam North Pole 2026 Christmas Countdown + Nice List | Add Your Child'",
+    "city": "Nice",
+    "country": "France",
+    "countryCode": "FR",
+    "latitude": 43.71,
+    "longitude": 7.262,
+    "player": "youtube",
+    "youtubeVideoId": "pgY-T-SFe00",
+    "provider": "Nice List Live",
+    "timeZone": "Europe/Paris"
+  },
+  {
     "id": "yt-2G2aFuZEYVM",
     "name": "Savona Webcam Live - Spiaggia di Zinola",
     "city": "Nice",
@@ -1066,19 +1118,6 @@
     "timeZone": "Europe/Paris"
   },
   {
-    "id": "yt-9EZWvHjok0U",
-    "name": "Watch & Track Santa LIVE 2026 (Nice List)",
-    "city": "Nice",
-    "country": "France",
-    "countryCode": "FR",
-    "latitude": 43.71,
-    "longitude": 7.262,
-    "player": "youtube",
-    "youtubeVideoId": "9EZWvHjok0U",
-    "provider": "Festive Studio",
-    "timeZone": "Europe/Paris"
-  },
-  {
     "id": "yt-QI-PPEW2Bgc",
     "name": "Live Webcam - Vue de Paris avec la Tour Eiffel et la Tour Montparnasse",
     "city": "Paris",
@@ -1089,19 +1128,6 @@
     "player": "youtube",
     "youtubeVideoId": "QI-PPEW2Bgc",
     "provider": "Paris75Webcam",
-    "timeZone": "Europe/Paris"
-  },
-  {
-    "id": "yt-pOL0u6K4wLI",
-    "name": "WebCam.NL | Charme.NL | live ultraHD camera. (4K)",
-    "city": "Paris",
-    "country": "France",
-    "countryCode": "FR",
-    "latitude": 47.61962,
-    "longitude": 2.49234,
-    "player": "youtube",
-    "youtubeVideoId": "pOL0u6K4wLI",
-    "provider": "WebCam NL",
     "timeZone": "Europe/Paris"
   },
   {
@@ -1443,32 +1469,6 @@
     "timeZone": "Asia/Makassar"
   },
   {
-    "id": "yt-fc58f5x18-w",
-    "name": "San Diego Harbor Island (S) Live Web Cam 4K",
-    "city": "Bali",
-    "country": "Indonesia",
-    "countryCode": "ID",
-    "latitude": 32.72416,
-    "longitude": -117.21308,
-    "player": "youtube",
-    "youtubeVideoId": "fc58f5x18-w",
-    "provider": "San Diego Web Cam",
-    "timeZone": "Asia/Makassar"
-  },
-  {
-    "id": "yt-iaBfYxbmwXA",
-    "name": "San Diego Harbor Island Live Web Cam 4K",
-    "city": "Bali",
-    "country": "Indonesia",
-    "countryCode": "ID",
-    "latitude": 32.72416,
-    "longitude": -117.21308,
-    "player": "youtube",
-    "youtubeVideoId": "iaBfYxbmwXA",
-    "provider": "San Diego Web Cam",
-    "timeZone": "Asia/Makassar"
-  },
-  {
     "id": "yt-wCPR2Lieee8",
     "name": "Dj Breakbeat Indonesia X Stadium Jakarta 2026 Nonstop 24 Jam",
     "city": "Jakarta",
@@ -1600,7 +1600,7 @@
   },
   {
     "id": "yt-FO9qGPwb1_Q",
-    "name": "LIVE Tokyo & Tallinn 24/7 | Peaceful City Live Cams for Relaxing",
+    "name": "LIVE Peaceful World 24/7 | Beautiful Places Around the World",
     "city": "Jerusalem",
     "country": "Israel",
     "countryCode": "IL",
@@ -2470,16 +2470,16 @@
     "timeZone": "Europe/Amsterdam"
   },
   {
-    "id": "yt-43qH0tDA6lM",
-    "name": "WebCam.NL | damrakbeursplein.amsterdam | live ultraHD PTZ camera Beurs van Berla",
+    "id": "yt-ZjfFGJlkjmE",
+    "name": "Webcam Grote Markt - Groningen",
     "city": "Amsterdam",
     "country": "Netherlands",
     "countryCode": "NL",
-    "latitude": 52.37506,
-    "longitude": 4.89617,
+    "latitude": 53.21863,
+    "longitude": 6.56827,
     "player": "youtube",
-    "youtubeVideoId": "43qH0tDA6lM",
-    "provider": "WebCam NL",
+    "youtubeVideoId": "ZjfFGJlkjmE",
+    "provider": "Bouwwebcam - live stream & timelapse video",
     "timeZone": "Europe/Amsterdam"
   },
   {
@@ -2821,7 +2821,7 @@
     "timeZone": "Asia/Manila"
   },
   {
-    "id": "yt-86oYJvSJTgM",
+    "id": "yt-u8r_beXDilc",
     "name": "Warszawa na żywo 🇵🇱 | Warsaw LIVE – panorama i Stadion Narodowy / City Skyline &",
     "city": "Warsaw",
     "country": "Poland",
@@ -2829,7 +2829,7 @@
     "latitude": 52.23,
     "longitude": 21.012,
     "player": "youtube",
-    "youtubeVideoId": "86oYJvSJTgM",
+    "youtubeVideoId": "u8r_beXDilc",
     "provider": "Warsaw Livestream",
     "timeZone": "Europe/Warsaw"
   },
@@ -2847,19 +2847,6 @@
     "timeZone": "Europe/Lisbon"
   },
   {
-    "id": "yt-u57ySoluRVA",
-    "name": "LIVE 24/7 Lisbon Airport Live Cam 23.12.2026 • Plane Spotting • Direto Aeroporto",
-    "city": "Lisbon",
-    "country": "Portugal",
-    "countryCode": "PT",
-    "latitude": 38.722,
-    "longitude": -9.139,
-    "player": "youtube",
-    "youtubeVideoId": "u57ySoluRVA",
-    "provider": "AVIAÇÃO TV",
-    "timeZone": "Europe/Lisbon"
-  },
-  {
     "id": "yt-w7rzgn6WXs8",
     "name": "LIVECAM - Marina de Portimão (Portugal)",
     "city": "Lisbon",
@@ -2870,6 +2857,19 @@
     "player": "youtube",
     "youtubeVideoId": "w7rzgn6WXs8",
     "provider": "Playocean",
+    "timeZone": "Europe/Lisbon"
+  },
+  {
+    "id": "yt-vfeM7Fq2tno",
+    "name": "Lisbon Airport Live 24/7 | Aeroporto de Lisboa em Direto | Plane Spotting in 3D",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "countryCode": "PT",
+    "latitude": 38.77885,
+    "longitude": -9.13198,
+    "player": "youtube",
+    "youtubeVideoId": "vfeM7Fq2tno",
+    "provider": "AirNav Radar",
     "timeZone": "Europe/Lisbon"
   },
   {
@@ -3302,6 +3302,19 @@
     "timeZone": "Europe/Madrid"
   },
   {
+    "id": "yt-k97SjNik7NQ",
+    "name": "24/7 LIVE Living Room Cam · Real Spanish Family in Madrid | No Script · Slow TV",
+    "city": "Madrid",
+    "country": "Spain",
+    "countryCode": "ES",
+    "latitude": 40.417,
+    "longitude": -3.704,
+    "player": "youtube",
+    "youtubeVideoId": "k97SjNik7NQ",
+    "provider": "The Family M&M",
+    "timeZone": "Europe/Madrid"
+  },
+  {
     "id": "yt-wPwlfMNtWWo",
     "name": "BÚHO REAL · DIRECTO · Cámara derecha · Noroeste de Madrid, España || LIVE Eurasi",
     "city": "Madrid",
@@ -3312,19 +3325,6 @@
     "player": "youtube",
     "youtubeVideoId": "wPwlfMNtWWo",
     "provider": "SEOBirdLife DIRECTO3",
-    "timeZone": "Europe/Madrid"
-  },
-  {
-    "id": "yt-nOsSK2zVmbw",
-    "name": "LIVE 24/7 Home Office & Game Room Cam · Madrid, Spain | Real Family Life · Slow",
-    "city": "Madrid",
-    "country": "Spain",
-    "countryCode": "ES",
-    "latitude": 40.417,
-    "longitude": -3.704,
-    "player": "youtube",
-    "youtubeVideoId": "nOsSK2zVmbw",
-    "provider": "The Family M&M",
     "timeZone": "Europe/Madrid"
   },
   {
@@ -3835,7 +3835,7 @@
     "timeZone": "Europe/Kyiv"
   },
   {
-    "id": "yt-xtWhfucL1ak",
+    "id": "yt-8Pdf4aT84Eg",
     "name": "UKRAINE LIVE NOW Real-Time Cameras Kyiv, Kharkiv, Odesa, Zaporizhzhia, Donetsk a",
     "city": "Kyiv",
     "country": "Ukraine",
@@ -3843,7 +3843,7 @@
     "latitude": 50.45,
     "longitude": 30.524,
     "player": "youtube",
-    "youtubeVideoId": "xtWhfucL1ak",
+    "youtubeVideoId": "8Pdf4aT84Eg",
     "provider": "Aurelian Mocanu",
     "timeZone": "Europe/Kyiv"
   },
@@ -3861,19 +3861,6 @@
     "timeZone": "Europe/Kyiv"
   },
   {
-    "id": "yt-UUnPG0m0N34",
-    "name": "Osprey LIVE Nest Cam, Abu Dhabi, UAE - SEASON 3",
-    "city": "Abu Dhabi",
-    "country": "United Arab Emirates",
-    "countryCode": "AE",
-    "latitude": 24.454,
-    "longitude": 54.377,
-    "player": "youtube",
-    "youtubeVideoId": "UUnPG0m0N34",
-    "provider": "Environment Agency - Abu Dhabi",
-    "timeZone": "Asia/Dubai"
-  },
-  {
     "id": "yt-P5TFBzXuOVY",
     "name": "Dubai Airport LIVE · DXB Departures & Arrivals Board + Runway Radar 24/7",
     "city": "Dubai",
@@ -3887,7 +3874,20 @@
     "timeZone": "Asia/Dubai"
   },
   {
-    "id": "yt-6CubQwMoAR8",
+    "id": "yt-AIT92pd5Hm4",
+    "name": "Dubai Live 24/7 🇦🇪 Amazing City Center [ 4K ] Walking Tour",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "countryCode": "AE",
+    "latitude": 25.205,
+    "longitude": 55.271,
+    "player": "youtube",
+    "youtubeVideoId": "AIT92pd5Hm4",
+    "provider": "UinDubai",
+    "timeZone": "Asia/Dubai"
+  },
+  {
+    "id": "yt-SSe7tXCDtMQ",
     "name": "Interstellar Tower, JVT Dubai | Live Construction Camera | Mr. Eight Development",
     "city": "Dubai",
     "country": "United Arab Emirates",
@@ -3895,7 +3895,7 @@
     "latitude": 25.205,
     "longitude": 55.271,
     "player": "youtube",
-    "youtubeVideoId": "6CubQwMoAR8",
+    "youtubeVideoId": "SSe7tXCDtMQ",
     "provider": "Mr. Eight | Branded Residences",
     "timeZone": "Asia/Dubai"
   },
@@ -4030,15 +4030,15 @@
     "timeZone": "Europe/London"
   },
   {
-    "id": "yt-_4H6_e9kY-s",
-    "name": "Heathrow Airport Live - Wednesday 23rd December 2026",
+    "id": "yt-olRcAPpAU0Y",
+    "name": "Heathrow Airport Live - Thursday 24th December 2026",
     "city": "London",
     "country": "United Kingdom",
     "countryCode": "GB",
     "latitude": 51.46799,
     "longitude": -0.45505,
     "player": "youtube",
-    "youtubeVideoId": "_4H6_e9kY-s",
+    "youtubeVideoId": "olRcAPpAU0Y",
     "provider": "Flight Focus 365",
     "timeZone": "Europe/London"
   },
@@ -4066,19 +4066,6 @@
     "player": "youtube",
     "youtubeVideoId": "JBfaZmbobr8",
     "provider": "Notting Hill Gate Cam",
-    "timeZone": "Europe/London"
-  },
-  {
-    "id": "yt-nGGdIGHLWoo",
-    "name": "LIVE: London Heathrow Airport - The Midweek Show [December 23rd]",
-    "city": "London",
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "latitude": 51.507,
-    "longitude": -0.128,
-    "player": "youtube",
-    "youtubeVideoId": "nGGdIGHLWoo",
-    "provider": "BIG JET TV",
     "timeZone": "Europe/London"
   },
   {
@@ -4667,41 +4654,41 @@
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-ct7IRmzDggk",
-    "name": "San Diego Shelter Island (N) Live Web Cam",
+    "id": "yt-fc58f5x18-w",
+    "name": "San Diego Harbor Island (S) Live Web Cam 4K",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 32.71943,
-    "longitude": -117.22042,
+    "latitude": 32.72416,
+    "longitude": -117.21308,
     "player": "youtube",
-    "youtubeVideoId": "ct7IRmzDggk",
+    "youtubeVideoId": "fc58f5x18-w",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-OUB8NDFSmFI",
-    "name": "San Diego Shelter Island Live Web Cam 4K",
+    "id": "yt-iaBfYxbmwXA",
+    "name": "San Diego Harbor Island Live Web Cam 4K",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 32.71943,
-    "longitude": -117.22042,
+    "latitude": 32.72416,
+    "longitude": -117.21308,
     "player": "youtube",
-    "youtubeVideoId": "OUB8NDFSmFI",
+    "youtubeVideoId": "iaBfYxbmwXA",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-cvP_F-c2Upw",
-    "name": "The Rooftop Bar | Oceanside, CA | San Diego Web Cam",
+    "id": "yt-edz0ux7JClE",
+    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 33.19457,
-    "longitude": -117.38279,
+    "latitude": 32.71574,
+    "longitude": -117.16108,
     "player": "youtube",
-    "youtubeVideoId": "cvP_F-c2Upw",
+    "youtubeVideoId": "edz0ux7JClE",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
@@ -5096,6 +5083,19 @@
     "timeZone": "America/New_York"
   },
   {
+    "id": "yt-NdW8Mh0lmOo",
+    "name": "Leavenworth Washington Live Webcam from Bavarian Lodge Suites & Mountain Modern",
+    "city": "Washington",
+    "country": "United States",
+    "countryCode": "US",
+    "latitude": 38.895,
+    "longitude": -77.036,
+    "player": "youtube",
+    "youtubeVideoId": "NdW8Mh0lmOo",
+    "provider": "Visit Leavenworth",
+    "timeZone": "America/New_York"
+  },
+  {
     "id": "yt-WEhuDqlxHmM",
     "name": "Live Outer Banks, NC Webcam from Twiddy & Company",
     "city": "Washington",
@@ -5106,19 +5106,6 @@
     "player": "youtube",
     "youtubeVideoId": "WEhuDqlxHmM",
     "provider": "Twiddy & Company Vacation Rentals",
-    "timeZone": "America/New_York"
-  },
-  {
-    "id": "yt-DKpD6rCgU_I",
-    "name": "Mount Washington Cog Railway Live Webcam",
-    "city": "Washington",
-    "country": "United States",
-    "countryCode": "US",
-    "latitude": 38.895,
-    "longitude": -77.036,
-    "player": "youtube",
-    "youtubeVideoId": "DKpD6rCgU_I",
-    "provider": "Mount Washington Cog Railway",
     "timeZone": "America/New_York"
   },
   {
