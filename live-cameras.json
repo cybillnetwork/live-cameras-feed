@@ -1,18 +1,5 @@
 [
   {
-    "id": "yt-bCuoe0pi_ik",
-    "name": "#argentina EN VIVO Buenos Aires, Mar de las Pampas, #Bariloche, Rosario, Mar del",
-    "city": "Buenos Aires",
-    "country": "Argentina",
-    "countryCode": "AR",
-    "latitude": -34.604,
-    "longitude": -58.382,
-    "player": "youtube",
-    "youtubeVideoId": "bCuoe0pi_ik",
-    "provider": "Argentina 247",
-    "timeZone": "America/Argentina/Buenos_Aires"
-  },
-  {
     "id": "yt-xoyKM6BQceM",
     "name": "BUENOS AIRES CIUDAD - ARGENTINA LIVE 24/7 🇦🇷 PASEOS Y TURISMO",
     "city": "Buenos Aires",
@@ -49,6 +36,19 @@
     "player": "youtube",
     "youtubeVideoId": "FqgTC1hW2TE",
     "provider": "Nahuel Valentini",
+    "timeZone": "America/Argentina/Buenos_Aires"
+  },
+  {
+    "id": "yt-bCuoe0pi_ik",
+    "name": "Navidad #Argentina en vivo. Buenos Aires, Mar de las Pampas, #Bariloche, Rosario",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "latitude": -34.604,
+    "longitude": -58.382,
+    "player": "youtube",
+    "youtubeVideoId": "bCuoe0pi_ik",
+    "provider": "Argentina 247",
     "timeZone": "America/Argentina/Buenos_Aires"
   },
   {
@@ -260,6 +260,19 @@
     "timeZone": "Australia/Sydney"
   },
   {
+    "id": "yt-QRGbHr9Vcqo",
+    "name": "Sydney Kingsford Smith Airport | Live Flight Arrivals & Departure Informations |",
+    "city": "Sydney",
+    "country": "Australia",
+    "countryCode": "AU",
+    "latitude": -33.869,
+    "longitude": 151.209,
+    "player": "youtube",
+    "youtubeVideoId": "QRGbHr9Vcqo",
+    "provider": "Live Airways Australia",
+    "timeZone": "Australia/Sydney"
+  },
+  {
     "id": "yt-5uZa3-RMFos",
     "name": "WebcamSydney 1 Live Stream of Harbour 24/7 (~4K)",
     "city": "Sydney",
@@ -338,19 +351,6 @@
     "timeZone": "Europe/Brussels"
   },
   {
-    "id": "yt-mM82FGW4TCA",
-    "name": "AO VIVO - RIO DE JANEIRO, COPACABANA, RECREIO, CABO FRIO, PERÓ #rio #praia",
-    "city": "Rio de Janeiro",
-    "country": "Brazil",
-    "countryCode": "BR",
-    "latitude": -22.907,
-    "longitude": -43.173,
-    "player": "youtube",
-    "youtubeVideoId": "mM82FGW4TCA",
-    "provider": "Transmissao Ao Vivo 24h",
-    "timeZone": "America/Sao_Paulo"
-  },
-  {
     "id": "yt-inTIu0bmtrE",
     "name": "AO VIVO | Relógio / Hora Atual em Brasília / Relógio em Tempo Real / Que Horas S",
     "city": "Rio de Janeiro",
@@ -416,6 +416,19 @@
     "timeZone": "America/Sao_Paulo"
   },
   {
+    "id": "yt-1wHvXwpc1Kk",
+    "name": "Webcam Rio de Janeiro Copacabana Posto 6 - 4k",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "latitude": -22.907,
+    "longitude": -43.173,
+    "player": "youtube",
+    "youtubeVideoId": "1wHvXwpc1Kk",
+    "provider": "Homes in Rio",
+    "timeZone": "America/Sao_Paulo"
+  },
+  {
     "id": "yt-MGIsnMzCR7w",
     "name": "Estação Ferroviária 1 em Santa Fé do Sul - SP",
     "city": "São Paulo",
@@ -456,7 +469,7 @@
   },
   {
     "id": "yt-iv_pnlX_td4",
-    "name": "TATUAPÉ SP AO VIVO/ Trens,Trânsito e Mobilidade Urbana",
+    "name": "SÃO PAULO TATUAPÉ SP AO VIVO/ Trens,Trânsito e Mobilidade Urbana",
     "city": "São Paulo",
     "country": "Brazil",
     "countryCode": "BR",
@@ -598,6 +611,19 @@
     "timeZone": "America/Toronto"
   },
   {
+    "id": "yt-0_Q0YJOaiu8",
+    "name": "Faucons UdeM - Caméra 3",
+    "city": "Montreal",
+    "country": "Canada",
+    "countryCode": "CA",
+    "latitude": 45.502,
+    "longitude": -73.567,
+    "player": "youtube",
+    "youtubeVideoId": "0_Q0YJOaiu8",
+    "provider": "Faucons UdeM",
+    "timeZone": "America/Toronto"
+  },
+  {
     "id": "yt-5KreuChhuwY",
     "name": "Faucons UdeM - Caméra 4",
     "city": "Montreal",
@@ -660,6 +686,19 @@
     "player": "youtube",
     "youtubeVideoId": "DbsjV_O67Ts",
     "provider": "The Currie’s",
+    "timeZone": "America/Toronto"
+  },
+  {
+    "id": "yt-RPFuf6_8szI",
+    "name": "Old Fort Niagara Lighthouse Webcam | Live Views of the Fort & Lake Ontario",
+    "city": "Niagara Falls",
+    "country": "Canada",
+    "countryCode": "CA",
+    "latitude": 43.09,
+    "longitude": -79.075,
+    "player": "youtube",
+    "youtubeVideoId": "RPFuf6_8szI",
+    "provider": "Old Fort Niagara Association",
     "timeZone": "America/Toronto"
   },
   {
@@ -1066,19 +1105,6 @@
     "timeZone": "Europe/Helsinki"
   },
   {
-    "id": "yt-NZtRhiUtoGQ",
-    "name": "Reindeer Cam LIVE 24/7 *AD FREE* @ Salla Wilderness Park in Finnish Lapland",
-    "city": "Helsinki",
-    "country": "Finland",
-    "countryCode": "FI",
-    "latitude": 60.17,
-    "longitude": 24.938,
-    "player": "youtube",
-    "youtubeVideoId": "NZtRhiUtoGQ",
-    "provider": "Nature by Studio Helsinki",
-    "timeZone": "Europe/Helsinki"
-  },
-  {
     "id": "yt-oNpNy2UPP5Q",
     "name": "Chamonix Cripple Creek Cam",
     "city": "Chamonix",
@@ -1092,16 +1118,16 @@
     "timeZone": "Europe/Paris"
   },
   {
-    "id": "yt-pgY-T-SFe00",
-    "name": "Santa LIVE Cam North Pole 2026 Christmas Countdown + Nice List | Add Your Child'",
+    "id": "yt-CD5ENI7dLJA",
+    "name": "Santa Caught on Camera | Live Santa Tracker 2026",
     "city": "Nice",
     "country": "France",
     "countryCode": "FR",
     "latitude": 43.71,
     "longitude": 7.262,
     "player": "youtube",
-    "youtubeVideoId": "pgY-T-SFe00",
-    "provider": "Nice List Live",
+    "youtubeVideoId": "CD5ENI7dLJA",
+    "provider": "EarthLiveTV",
     "timeZone": "Europe/Paris"
   },
   {
@@ -1365,19 +1391,6 @@
     "timeZone": "Europe/Berlin"
   },
   {
-    "id": "yt-46nCAUopd28",
-    "name": "City of Jefferson Fire Dept Live Weather Cam of Downtown Jefferson.",
-    "city": "Athens",
-    "country": "Greece",
-    "countryCode": "GR",
-    "latitude": 37.984,
-    "longitude": 23.728,
-    "player": "youtube",
-    "youtubeVideoId": "46nCAUopd28",
-    "provider": "City of Jefferson Fire Dept ",
-    "timeZone": "Europe/Athens"
-  },
-  {
     "id": "yt-jcJDnxc3ADk",
     "name": "Tinos Island New Port Live Streaming Camera ~ Vidalis Rent a Car since 1980",
     "city": "Santorini",
@@ -1469,6 +1482,45 @@
     "timeZone": "Asia/Makassar"
   },
   {
+    "id": "yt-ct7IRmzDggk",
+    "name": "San Diego Shelter Island (N) Live Web Cam",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": 32.71943,
+    "longitude": -117.22042,
+    "player": "youtube",
+    "youtubeVideoId": "ct7IRmzDggk",
+    "provider": "San Diego Web Cam",
+    "timeZone": "Asia/Makassar"
+  },
+  {
+    "id": "yt-OUB8NDFSmFI",
+    "name": "San Diego Shelter Island Live Web Cam 4K",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": 32.71943,
+    "longitude": -117.22042,
+    "player": "youtube",
+    "youtubeVideoId": "OUB8NDFSmFI",
+    "provider": "San Diego Web Cam",
+    "timeZone": "Asia/Makassar"
+  },
+  {
+    "id": "yt-cvP_F-c2Upw",
+    "name": "The Rooftop Bar | Oceanside, CA | San Diego Web Cam",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": 33.19457,
+    "longitude": -117.38279,
+    "player": "youtube",
+    "youtubeVideoId": "cvP_F-c2Upw",
+    "provider": "San Diego Web Cam",
+    "timeZone": "Asia/Makassar"
+  },
+  {
     "id": "yt-wCPR2Lieee8",
     "name": "Dj Breakbeat Indonesia X Stadium Jakarta 2026 Nonstop 24 Jam",
     "city": "Jakarta",
@@ -1492,6 +1544,19 @@
     "player": "youtube",
     "youtubeVideoId": "zZowGIkUb-k",
     "provider": "ApriNaLdyTM",
+    "timeZone": "Asia/Jakarta"
+  },
+  {
+    "id": "yt-tBTOYPKN0nc",
+    "name": "Live 25/12/2026 Campursari Bintang Samudera - Resepsi \"Tria Sofiana & M. Irpan\"",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": -6.208,
+    "longitude": 106.846,
+    "player": "youtube",
+    "youtubeVideoId": "tBTOYPKN0nc",
+    "provider": "Cerah Foto Cijantung",
     "timeZone": "Asia/Jakarta"
   },
   {
@@ -1622,19 +1687,6 @@
     "player": "youtube",
     "youtubeVideoId": "3CGGTwSf9Q4",
     "provider": "Daystar",
-    "timeZone": "Asia/Jerusalem"
-  },
-  {
-    "id": "yt-LMHUcDktP-w",
-    "name": "The Western Wall - Main Plaza Live Cam | מצלמות הכותל",
-    "city": "Jerusalem",
-    "country": "Israel",
-    "countryCode": "IL",
-    "latitude": 31.778,
-    "longitude": 35.235,
-    "player": "youtube",
-    "youtubeVideoId": "LMHUcDktP-w",
-    "provider": "הכותל המערבי ",
     "timeZone": "Asia/Jerusalem"
   },
   {
@@ -2275,7 +2327,7 @@
     "timeZone": "Asia/Tokyo"
   },
   {
-    "id": "yt-NeHO46kDJ20",
+    "id": "yt-IEq-ybYkNnA",
     "name": "Cancún Quintana Roo, En Vivo | Vista Panorámica de Punta Cancún",
     "city": "Cancún",
     "country": "Mexico",
@@ -2283,7 +2335,7 @@
     "latitude": 21.161,
     "longitude": -86.851,
     "player": "youtube",
-    "youtubeVideoId": "NeHO46kDJ20",
+    "youtubeVideoId": "IEq-ybYkNnA",
     "provider": "Webcams de México TV",
     "timeZone": "America/Cancun"
   },
@@ -3302,19 +3354,6 @@
     "timeZone": "Europe/Madrid"
   },
   {
-    "id": "yt-k97SjNik7NQ",
-    "name": "24/7 LIVE Living Room Cam · Real Spanish Family in Madrid | No Script · Slow TV",
-    "city": "Madrid",
-    "country": "Spain",
-    "countryCode": "ES",
-    "latitude": 40.417,
-    "longitude": -3.704,
-    "player": "youtube",
-    "youtubeVideoId": "k97SjNik7NQ",
-    "provider": "The Family M&M",
-    "timeZone": "Europe/Madrid"
-  },
-  {
     "id": "yt-wPwlfMNtWWo",
     "name": "BÚHO REAL · DIRECTO · Cámara derecha · Noroeste de Madrid, España || LIVE Eurasi",
     "city": "Madrid",
@@ -3835,19 +3874,6 @@
     "timeZone": "Europe/Kyiv"
   },
   {
-    "id": "yt-8Pdf4aT84Eg",
-    "name": "UKRAINE LIVE NOW Real-Time Cameras Kyiv, Kharkiv, Odesa, Zaporizhzhia, Donetsk a",
-    "city": "Kyiv",
-    "country": "Ukraine",
-    "countryCode": "UA",
-    "latitude": 50.45,
-    "longitude": 30.524,
-    "player": "youtube",
-    "youtubeVideoId": "8Pdf4aT84Eg",
-    "provider": "Aurelian Mocanu",
-    "timeZone": "Europe/Kyiv"
-  },
-  {
     "id": "yt-e2gC37ILQmk",
     "name": "Ukraine live cam from Kyiv, Odessa, Kharkiv, Kramatorsk, Sloviansk, Donetsk, Dni",
     "city": "Kyiv",
@@ -3871,19 +3897,6 @@
     "player": "youtube",
     "youtubeVideoId": "P5TFBzXuOVY",
     "provider": "SkyRadar 24",
-    "timeZone": "Asia/Dubai"
-  },
-  {
-    "id": "yt-AIT92pd5Hm4",
-    "name": "Dubai Live 24/7 🇦🇪 Amazing City Center [ 4K ] Walking Tour",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "countryCode": "AE",
-    "latitude": 25.205,
-    "longitude": 55.271,
-    "player": "youtube",
-    "youtubeVideoId": "AIT92pd5Hm4",
-    "provider": "UinDubai",
     "timeZone": "Asia/Dubai"
   },
   {
@@ -3978,19 +3991,6 @@
     "timeZone": "Europe/London"
   },
   {
-    "id": "yt-Ahnfv5hZW4s",
-    "name": "Live Webcam East Beach, Isle of Berneray, Outer Hebrides, Scotland, 24 Hour Live",
-    "city": "Edinburgh",
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "latitude": 57.71871,
-    "longitude": -7.17286,
-    "player": "youtube",
-    "youtubeVideoId": "Ahnfv5hZW4s",
-    "provider": "East Beach Berneray",
-    "timeZone": "Europe/London"
-  },
-  {
     "id": "yt-d2Ii5ybhbQY",
     "name": "Scotland Edinburgh UK LIVE Cam Webcam Stream 4K HD Arthur's Seat. Salisbury Crag",
     "city": "Edinburgh",
@@ -4030,15 +4030,15 @@
     "timeZone": "Europe/London"
   },
   {
-    "id": "yt-olRcAPpAU0Y",
-    "name": "Heathrow Airport Live - Thursday 24th December 2026",
+    "id": "yt-Xlx8eGh1sjE",
+    "name": "Heathrow Airport Live - Friday 25th December 2026",
     "city": "London",
     "country": "United Kingdom",
     "countryCode": "GB",
     "latitude": 51.46799,
     "longitude": -0.45505,
     "player": "youtube",
-    "youtubeVideoId": "olRcAPpAU0Y",
+    "youtubeVideoId": "Xlx8eGh1sjE",
     "provider": "Flight Focus 365",
     "timeZone": "Europe/London"
   },
@@ -4066,6 +4066,19 @@
     "player": "youtube",
     "youtubeVideoId": "JBfaZmbobr8",
     "provider": "Notting Hill Gate Cam",
+    "timeZone": "Europe/London"
+  },
+  {
+    "id": "yt-OPTz2f3vCgo",
+    "name": "LIVE: London Heathrow Airport - The Christmas Show",
+    "city": "London",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "latitude": 51.46799,
+    "longitude": -0.45505,
+    "player": "youtube",
+    "youtubeVideoId": "OPTz2f3vCgo",
+    "provider": "BIG JET TV",
     "timeZone": "Europe/London"
   },
   {
@@ -4226,7 +4239,7 @@
   },
   {
     "id": "yt-wPCrbAjyl6U",
-    "name": "Boston Common LIVE - Christmas on the Common | 24/7 Boston Skyline Webcam",
+    "name": "Boston Common LIVE - Flood Warning | 24/7 Boston Skyline Webcam",
     "city": "Boston",
     "country": "United States",
     "countryCode": "US",
@@ -5015,19 +5028,6 @@
     "player": "youtube",
     "youtubeVideoId": "wSZCdFJNkR4",
     "provider": "Virtual Railfan",
-    "timeZone": "America/Los_Angeles"
-  },
-  {
-    "id": "yt-2WX0Vlb7hto",
-    "name": "LIVE Plane Spotting at Seattle Sea-Tac Airport (SEA) | 4K + ATC | Mount Rainier",
-    "city": "Seattle",
-    "country": "United States",
-    "countryCode": "US",
-    "latitude": 47.606,
-    "longitude": -122.332,
-    "player": "youtube",
-    "youtubeVideoId": "2WX0Vlb7hto",
-    "provider": "Rainier Aviation",
     "timeZone": "America/Los_Angeles"
   },
   {
