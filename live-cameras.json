@@ -247,19 +247,6 @@
     "timeZone": "Australia/Perth"
   },
   {
-    "id": "yt-0m3nj57AcPc",
-    "name": "LIVE DRAW KENTUCKY | SDY | Orailcam: Ashland, VA USA | Virtual Railfan | SYDNEY",
-    "city": "Sydney",
-    "country": "Australia",
-    "countryCode": "AU",
-    "latitude": -33.869,
-    "longitude": 151.209,
-    "player": "youtube",
-    "youtubeVideoId": "0m3nj57AcPc",
-    "provider": "TRAVEL DRAW HK",
-    "timeZone": "Australia/Sydney"
-  },
-  {
     "id": "yt-6FLSjlQhiKo",
     "name": "Sydney Harbour Live Camera 🇦🇺 | Clean Bridge & Opera House View",
     "city": "Sydney",
@@ -936,6 +923,19 @@
     "timeZone": "America/Santiago"
   },
   {
+    "id": "yt-edz0ux7JClE",
+    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
+    "city": "Santiago",
+    "country": "Chile",
+    "countryCode": "CL",
+    "latitude": 32.71574,
+    "longitude": -117.16108,
+    "player": "youtube",
+    "youtubeVideoId": "edz0ux7JClE",
+    "provider": "San Diego Web Cam",
+    "timeZone": "America/Santiago"
+  },
+  {
     "id": "yt-0ImA9IcyQwA",
     "name": "Klein Curaçao | Mermaid Boat Trips | LIVE Cam",
     "city": "Bogotá",
@@ -1131,16 +1131,16 @@
     "timeZone": "Europe/Paris"
   },
   {
-    "id": "yt-CD5ENI7dLJA",
-    "name": "Santa Caught on Camera | Live Santa Tracker 2026",
+    "id": "yt-qp_nJUfrTok",
+    "name": "Live Deer Cam 24/7 | Whitetail Deer Feeding Live from Canada - Christmas Week",
     "city": "Nice",
     "country": "France",
     "countryCode": "FR",
-    "latitude": 43.71,
-    "longitude": 7.262,
+    "latitude": 56.13037,
+    "longitude": -106.34677,
     "player": "youtube",
-    "youtubeVideoId": "CD5ENI7dLJA",
-    "provider": "EarthLiveTV",
+    "youtubeVideoId": "qp_nJUfrTok",
+    "provider": "Deer Streams",
     "timeZone": "Europe/Paris"
   },
   {
@@ -1313,16 +1313,16 @@
     "timeZone": "Europe/Berlin"
   },
   {
-    "id": "yt-_osxBv_vtNI",
-    "name": "Port of Hamburg LIVE 24/7 Giant Container Ships & Cruise Ships on the Elbe",
+    "id": "yt-voexm7WL60o",
+    "name": "Live vom alten Leuchtturm Balje: 24/7 Elbe-Shipcam Containerschiffe & maritime G",
     "city": "Hamburg",
     "country": "Germany",
     "countryCode": "DE",
-    "latitude": 53.551,
-    "longitude": 9.994,
+    "latitude": 53.85961,
+    "longitude": 9.0804,
     "player": "youtube",
-    "youtubeVideoId": "_osxBv_vtNI",
-    "provider": "Ahmed Nheri",
+    "youtubeVideoId": "voexm7WL60o",
+    "provider": "Elbcam Shipspotting",
     "timeZone": "Europe/Berlin"
   },
   {
@@ -1482,6 +1482,19 @@
     "timeZone": "Asia/Kolkata"
   },
   {
+    "id": "yt-CjGnh5M4eVM",
+    "name": "Sayyid Musthakurahman Thangal Chattakal & Anas Siddeeqi Bengaluru Speech @Addur",
+    "city": "Bengaluru",
+    "country": "India",
+    "countryCode": "IN",
+    "latitude": 12.972,
+    "longitude": 77.595,
+    "player": "youtube",
+    "youtubeVideoId": "CjGnh5M4eVM",
+    "provider": "SJS Media Live Tv",
+    "timeZone": "Asia/Kolkata"
+  },
+  {
     "id": "yt-L1duJDAqbJY",
     "name": "Bali Weather Live Webcam | Wide 4K Panorama from Bukit Jimbaran",
     "city": "Bali",
@@ -1504,7 +1517,33 @@
     "longitude": 115.189,
     "player": "youtube",
     "youtubeVideoId": "_DgTrpyva_o",
-    "provider": "Drift_Live24",
+    "provider": "Drift Live 24",
+    "timeZone": "Asia/Makassar"
+  },
+  {
+    "id": "yt-fc58f5x18-w",
+    "name": "San Diego Harbor Island (S) Live Web Cam 4K",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": 32.72416,
+    "longitude": -117.21308,
+    "player": "youtube",
+    "youtubeVideoId": "fc58f5x18-w",
+    "provider": "San Diego Web Cam",
+    "timeZone": "Asia/Makassar"
+  },
+  {
+    "id": "yt-iaBfYxbmwXA",
+    "name": "San Diego Harbor Island Live Web Cam 4K",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": 32.72416,
+    "longitude": -117.21308,
+    "player": "youtube",
+    "youtubeVideoId": "iaBfYxbmwXA",
+    "provider": "San Diego Web Cam",
     "timeZone": "Asia/Makassar"
   },
   {
@@ -1531,19 +1570,6 @@
     "player": "youtube",
     "youtubeVideoId": "zZowGIkUb-k",
     "provider": "ApriNaLdyTM",
-    "timeZone": "Asia/Jakarta"
-  },
-  {
-    "id": "yt-Ji-AkvSFazE",
-    "name": "LIVE STREAMING H2C PROJECT || WEEDING PARTY RAHMA SUCI & WIKO - 27 DES 2026 - CI",
-    "city": "Jakarta",
-    "country": "Indonesia",
-    "countryCode": "ID",
-    "latitude": -6.208,
-    "longitude": 106.846,
-    "player": "youtube",
-    "youtubeVideoId": "Ji-AkvSFazE",
-    "provider": "WPRO STUDIO",
     "timeZone": "Asia/Jakarta"
   },
   {
@@ -1677,6 +1703,19 @@
     "timeZone": "Asia/Jerusalem"
   },
   {
+    "id": "yt-LMHUcDktP-w",
+    "name": "The Western Wall - Main Plaza Live Cam | מצלמות הכותל",
+    "city": "Jerusalem",
+    "country": "Israel",
+    "countryCode": "IL",
+    "latitude": 31.778,
+    "longitude": 35.235,
+    "player": "youtube",
+    "youtubeVideoId": "LMHUcDktP-w",
+    "provider": "הכותל המערבי ",
+    "timeZone": "Asia/Jerusalem"
+  },
+  {
     "id": "yt-dsoM6TYIkOI",
     "name": "Milan Skyline Live",
     "city": "Milan",
@@ -1700,6 +1739,19 @@
     "player": "youtube",
     "youtubeVideoId": "FxCMM7fhw_E",
     "provider": "Italian Digital Landscapes",
+    "timeZone": "Europe/Rome"
+  },
+  {
+    "id": "yt-_xhLV-TJpd8",
+    "name": "LIVE Black Eagle Nest Cam: South Africa - Africam | explore.org",
+    "city": "Naples",
+    "country": "Italy",
+    "countryCode": "IT",
+    "latitude": -24.00823,
+    "longitude": 30.68382,
+    "player": "youtube",
+    "youtubeVideoId": "_xhLV-TJpd8",
+    "provider": "Explore Eagle Nest Cams",
     "timeZone": "Europe/Rome"
   },
   {
@@ -2247,6 +2299,19 @@
     "youtubeVideoId": "ZN4gh5IOowM",
     "provider": "大丸有協議会",
     "timeZone": "Asia/Tokyo"
+  },
+  {
+    "id": "yt-Q-Nvwf4_6ig",
+    "name": "KL Atmosphere Daily Live Stream (27 Disember 2026)",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "countryCode": "MY",
+    "latitude": 3.139,
+    "longitude": 101.687,
+    "player": "youtube",
+    "youtubeVideoId": "Q-Nvwf4_6ig",
+    "provider": "KL Atmosphere Daily",
+    "timeZone": "Asia/Kuala_Lumpur"
   },
   {
     "id": "yt-IEq-ybYkNnA",
@@ -3263,6 +3328,19 @@
     "timeZone": "Europe/Madrid"
   },
   {
+    "id": "yt-jmYgpAQlaA0",
+    "name": "LIVE: Gavi, Gordon, Koundé, Pedri, Raphinha & Rodri Lead Barcelona Training Sess",
+    "city": "Barcelona",
+    "country": "Spain",
+    "countryCode": "ES",
+    "latitude": 41.388,
+    "longitude": 2.17,
+    "player": "youtube",
+    "youtubeVideoId": "jmYgpAQlaA0",
+    "provider": "APT Sports",
+    "timeZone": "Europe/Madrid"
+  },
+  {
     "id": "yt-ovYQ26GqWRQ",
     "name": "Mallorca Live Webcam Sant Elm (San Telmo) – Stunning Sea Views & Beach Live Cam",
     "city": "Barcelona",
@@ -3289,16 +3367,16 @@
     "timeZone": "Europe/Madrid"
   },
   {
-    "id": "yt-twj9a55w-hs",
-    "name": "LIVE 24/7 Home Office & Game Room Cam · Madrid, Spain | Real Family Life · Slow",
+    "id": "yt-eWi9KjFisdA",
+    "name": "BÚHO REAL · DIRECTO · Cámara izquierda · Noroeste de Madrid, España || LIVE Eura",
     "city": "Madrid",
     "country": "Spain",
     "countryCode": "ES",
     "latitude": 40.417,
     "longitude": -3.704,
     "player": "youtube",
-    "youtubeVideoId": "twj9a55w-hs",
-    "provider": "The Family M&M",
+    "youtubeVideoId": "eWi9KjFisdA",
+    "provider": "SEOBirdLife DIRECTO3",
     "timeZone": "Europe/Madrid"
   },
   {
@@ -3597,7 +3675,7 @@
     "longitude": 100.502,
     "player": "youtube",
     "youtubeVideoId": "fZ1SG5FMhY0",
-    "provider": "Drift_Live24",
+    "provider": "Drift Live 24",
     "timeZone": "Asia/Bangkok"
   },
   {
@@ -3623,6 +3701,32 @@
     "longitude": 100.877,
     "player": "youtube",
     "youtubeVideoId": "Tj6irIQP9OU",
+    "provider": "Thai Street Life 4K",
+    "timeZone": "Asia/Bangkok"
+  },
+  {
+    "id": "yt-rmdPgoyw9Ew",
+    "name": "LIVE [4K] How Is Pattaya Now? 🇹🇭 Walking Street to Beach Road | Real Thailand Ni",
+    "city": "Pattaya",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "latitude": 12.927,
+    "longitude": 100.877,
+    "player": "youtube",
+    "youtubeVideoId": "rmdPgoyw9Ew",
+    "provider": "Explore Thailand Live",
+    "timeZone": "Asia/Bangkok"
+  },
+  {
+    "id": "yt-4O26IKGl7qI",
+    "name": "LIVE [4K] How is Pattaya Now - Night Experience | Walking Through Pattaya's Famo",
+    "city": "Pattaya",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "latitude": 12.927,
+    "longitude": 100.877,
+    "player": "youtube",
+    "youtubeVideoId": "4O26IKGl7qI",
     "provider": "Thai Street Life 4K",
     "timeZone": "Asia/Bangkok"
   },
@@ -3796,20 +3900,20 @@
     "timeZone": "Europe/Istanbul"
   },
   {
-    "id": "yt-VV0soGIgfOQ",
-    "name": "24/7 Live Cams: Ukraine – Russia Conflict",
+    "id": "yt-48jYxG1FbXk",
+    "name": "LIVE DRAW POIPET | BULLSEYE | Railcam: Ashland, VA USA | Virtual Railfan | KYIV",
     "city": "Kyiv",
     "country": "Ukraine",
     "countryCode": "UA",
     "latitude": 50.45,
     "longitude": 30.524,
     "player": "youtube",
-    "youtubeVideoId": "VV0soGIgfOQ",
-    "provider": "Live Perspectives",
+    "youtubeVideoId": "48jYxG1FbXk",
+    "provider": "LIVE DRAW BOBBY",
     "timeZone": "Europe/Kyiv"
   },
   {
-    "id": "yt-MR4B6v-odK4",
+    "id": "yt-kxp7cHf9aco",
     "name": "UKRAINE LIVE NOW Real-Time Cameras Kyiv, Kharkiv, Odesa, Zaporizhzhia, Donetsk a",
     "city": "Kyiv",
     "country": "Ukraine",
@@ -3817,7 +3921,7 @@
     "latitude": 50.45,
     "longitude": 30.524,
     "player": "youtube",
-    "youtubeVideoId": "MR4B6v-odK4",
+    "youtubeVideoId": "kxp7cHf9aco",
     "provider": "Aurelian Mocanu",
     "timeZone": "Europe/Kyiv"
   },
@@ -3948,7 +4052,7 @@
     "longitude": -3.189,
     "player": "youtube",
     "youtubeVideoId": "lyROWpLIBEY",
-    "provider": "Drift_Live24",
+    "provider": "Drift Live 24",
     "timeZone": "Europe/London"
   },
   {
@@ -3965,6 +4069,19 @@
     "timeZone": "Europe/London"
   },
   {
+    "id": "yt-BbkN2mT30fY",
+    "name": "Heathrow Airport Live - Sunday 27th December 2026",
+    "city": "London",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "latitude": 51.46799,
+    "longitude": -0.45505,
+    "player": "youtube",
+    "youtubeVideoId": "BbkN2mT30fY",
+    "provider": "Flight Focus 365",
+    "timeZone": "Europe/London"
+  },
+  {
     "id": "yt-vCMwqUQ0QMA",
     "name": "LIVE 24/7 Heathrow Airport Action Runways 27L & 27R | LIVE Plane Spotting with A",
     "city": "London",
@@ -3975,6 +4092,19 @@
     "player": "youtube",
     "youtubeVideoId": "vCMwqUQ0QMA",
     "provider": "Cornell Kawall",
+    "timeZone": "Europe/London"
+  },
+  {
+    "id": "yt-c6P0_rRyisE",
+    "name": "LIVE New London, CT Railcam | Railside Live",
+    "city": "London",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "latitude": 51.507,
+    "longitude": -0.128,
+    "player": "youtube",
+    "youtubeVideoId": "c6P0_rRyisE",
+    "provider": "Railside Live",
     "timeZone": "Europe/London"
   },
   {
@@ -5057,7 +5187,7 @@
     "timeZone": "America/New_York"
   },
   {
-    "id": "yt-kTIrhoR48wk",
+    "id": "yt-8mltOWUgzW0",
     "name": "Hanoi Live Camera 24/7 - Vinh Tuy Bridge & Red River | Trực Tiếp Hà Nội 2K • Nhạ",
     "city": "Hanoi",
     "country": "Vietnam",
@@ -5065,7 +5195,7 @@
     "latitude": 21.028,
     "longitude": 105.834,
     "player": "youtube",
-    "youtubeVideoId": "kTIrhoR48wk",
+    "youtubeVideoId": "8mltOWUgzW0",
     "provider": "Ha Noi Live Cam",
     "timeZone": "Asia/Ho_Chi_Minh"
   },
