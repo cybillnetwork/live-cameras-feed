@@ -52,19 +52,6 @@
     "timeZone": "America/Argentina/Buenos_Aires"
   },
   {
-    "id": "yt-v6l6NuYErjo",
-    "name": "SAN BERNARDO - Peatonal Chiozza - LA COSTA | ARGENTINA LIVE 24/7 PASEOS Y TURISM",
-    "city": "Buenos Aires",
-    "country": "Argentina",
-    "countryCode": "AR",
-    "latitude": -34.604,
-    "longitude": -58.382,
-    "player": "youtube",
-    "youtubeVideoId": "v6l6NuYErjo",
-    "provider": "Paseos y Turismo",
-    "timeZone": "America/Argentina/Buenos_Aires"
-  },
-  {
     "id": "yt-ONhWpU8JbWQ",
     "name": "SAN BERNARDO Playa - Partido de la Costa | ARGENTINA LIVE 24/7 PASEOS Y TURISMO",
     "city": "Buenos Aires",
@@ -245,6 +232,19 @@
     "youtubeVideoId": "WyuvxYlnA60",
     "provider": "Live Airways Australia",
     "timeZone": "Australia/Perth"
+  },
+  {
+    "id": "yt-j49rJFqJl7I",
+    "name": "LIVE DRAW KENTUCKY | SDY | Orailcam: Ashland, VA USA | Virtual Railfan | CALIFOR",
+    "city": "Sydney",
+    "country": "Australia",
+    "countryCode": "AU",
+    "latitude": -33.869,
+    "longitude": 151.209,
+    "player": "youtube",
+    "youtubeVideoId": "j49rJFqJl7I",
+    "provider": "LIVE MANG SOMA",
+    "timeZone": "Australia/Sydney"
   },
   {
     "id": "yt-6FLSjlQhiKo",
@@ -469,7 +469,7 @@
   },
   {
     "id": "yt-iv_pnlX_td4",
-    "name": "SÃO PAULO TATUAPÉ SP AO VIVO/ Trens,Trânsito e Mobilidade Urbana",
+    "name": "SÃO PAULO AO VIVO/TATUAPÉ",
     "city": "São Paulo",
     "country": "Brazil",
     "countryCode": "BR",
@@ -833,7 +833,7 @@
   },
   {
     "id": "yt-GHEmhcWjiTE",
-    "name": "Vancouver LIVE 24/7 | Harbour Action, Seaplanes & Skyline Views",
+    "name": "Vancouver LIVE 24/7 | Harbour Action and Downtown Skyline Views",
     "city": "Vancouver",
     "country": "Canada",
     "countryCode": "CA",
@@ -923,16 +923,16 @@
     "timeZone": "America/Santiago"
   },
   {
-    "id": "yt-edz0ux7JClE",
-    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
+    "id": "yt-NS6uYWtwWvA",
+    "name": "Ledrium - Tobalaba, MUT, Av. Providencia, Santiago, Chile, Live cam, en vivo, en",
     "city": "Santiago",
     "country": "Chile",
     "countryCode": "CL",
-    "latitude": 32.71574,
-    "longitude": -117.16108,
+    "latitude": -33.449,
+    "longitude": -70.669,
     "player": "youtube",
-    "youtubeVideoId": "edz0ux7JClE",
-    "provider": "San Diego Web Cam",
+    "youtubeVideoId": "NS6uYWtwWvA",
+    "provider": "Ledrium",
     "timeZone": "America/Santiago"
   },
   {
@@ -986,6 +986,58 @@
     "youtubeVideoId": "upOiG0CMlnw",
     "provider": "Croatia - Live panorama view",
     "timeZone": "Europe/Zagreb"
+  },
+  {
+    "id": "yt-jNKzfqjNpw0",
+    "name": "CUBA AFTERMATH LIVE: First Views Of Havana After US Hits Military Targets In Cub",
+    "city": "Havana",
+    "country": "Cuba",
+    "countryCode": "CU",
+    "latitude": 23.113,
+    "longitude": -82.366,
+    "player": "youtube",
+    "youtubeVideoId": "jNKzfqjNpw0",
+    "provider": "NDTV World",
+    "timeZone": "America/Havana"
+  },
+  {
+    "id": "yt-JNZC6uPMMc8",
+    "name": "LIVE From Cuba: View of Havana After US Lunches 'Precision Strikes' on Cuba | Pr",
+    "city": "Havana",
+    "country": "Cuba",
+    "countryCode": "CU",
+    "latitude": 21.52176,
+    "longitude": -77.78117,
+    "player": "youtube",
+    "youtubeVideoId": "JNZC6uPMMc8",
+    "provider": "CNBC-TV18",
+    "timeZone": "America/Havana"
+  },
+  {
+    "id": "yt-cM2QWQvmSHs",
+    "name": "LIVE: U.S. BOMBS CUBA; American Military Launches Precision Strike On Havana | T",
+    "city": "Havana",
+    "country": "Cuba",
+    "countryCode": "CU",
+    "latitude": 23.113,
+    "longitude": -82.366,
+    "player": "youtube",
+    "youtubeVideoId": "cM2QWQvmSHs",
+    "provider": "Times Of India",
+    "timeZone": "America/Havana"
+  },
+  {
+    "id": "yt-F0_tOiQD7t0",
+    "name": "LIVE: View from Havana after US launches strikes on Cuba",
+    "city": "Havana",
+    "country": "Cuba",
+    "countryCode": "CU",
+    "latitude": 23.113,
+    "longitude": -82.366,
+    "player": "youtube",
+    "youtubeVideoId": "F0_tOiQD7t0",
+    "provider": "Associated Press",
+    "timeZone": "America/Havana"
   },
   {
     "id": "yt-qhXQgd4YKcw",
@@ -1128,19 +1180,6 @@
     "player": "youtube",
     "youtubeVideoId": "oNpNy2UPP5Q",
     "provider": "FOX21 News",
-    "timeZone": "Europe/Paris"
-  },
-  {
-    "id": "yt-qp_nJUfrTok",
-    "name": "Live Deer Cam 24/7 | Whitetail Deer Feeding Live from Canada - Christmas Week",
-    "city": "Nice",
-    "country": "France",
-    "countryCode": "FR",
-    "latitude": 56.13037,
-    "longitude": -106.34677,
-    "player": "youtube",
-    "youtubeVideoId": "qp_nJUfrTok",
-    "provider": "Deer Streams",
     "timeZone": "Europe/Paris"
   },
   {
@@ -1482,19 +1521,6 @@
     "timeZone": "Asia/Kolkata"
   },
   {
-    "id": "yt-CjGnh5M4eVM",
-    "name": "Sayyid Musthakurahman Thangal Chattakal & Anas Siddeeqi Bengaluru Speech @Addur",
-    "city": "Bengaluru",
-    "country": "India",
-    "countryCode": "IN",
-    "latitude": 12.972,
-    "longitude": 77.595,
-    "player": "youtube",
-    "youtubeVideoId": "CjGnh5M4eVM",
-    "provider": "SJS Media Live Tv",
-    "timeZone": "Asia/Kolkata"
-  },
-  {
     "id": "yt-L1duJDAqbJY",
     "name": "Bali Weather Live Webcam | Wide 4K Panorama from Bukit Jimbaran",
     "city": "Bali",
@@ -1518,32 +1544,6 @@
     "player": "youtube",
     "youtubeVideoId": "_DgTrpyva_o",
     "provider": "Drift Live 24",
-    "timeZone": "Asia/Makassar"
-  },
-  {
-    "id": "yt-fc58f5x18-w",
-    "name": "San Diego Harbor Island (S) Live Web Cam 4K",
-    "city": "Bali",
-    "country": "Indonesia",
-    "countryCode": "ID",
-    "latitude": 32.72416,
-    "longitude": -117.21308,
-    "player": "youtube",
-    "youtubeVideoId": "fc58f5x18-w",
-    "provider": "San Diego Web Cam",
-    "timeZone": "Asia/Makassar"
-  },
-  {
-    "id": "yt-iaBfYxbmwXA",
-    "name": "San Diego Harbor Island Live Web Cam 4K",
-    "city": "Bali",
-    "country": "Indonesia",
-    "countryCode": "ID",
-    "latitude": 32.72416,
-    "longitude": -117.21308,
-    "player": "youtube",
-    "youtubeVideoId": "iaBfYxbmwXA",
-    "provider": "San Diego Web Cam",
     "timeZone": "Asia/Makassar"
   },
   {
@@ -1739,19 +1739,6 @@
     "player": "youtube",
     "youtubeVideoId": "FxCMM7fhw_E",
     "provider": "Italian Digital Landscapes",
-    "timeZone": "Europe/Rome"
-  },
-  {
-    "id": "yt-_xhLV-TJpd8",
-    "name": "LIVE Black Eagle Nest Cam: South Africa - Africam | explore.org",
-    "city": "Naples",
-    "country": "Italy",
-    "countryCode": "IT",
-    "latitude": -24.00823,
-    "longitude": 30.68382,
-    "player": "youtube",
-    "youtubeVideoId": "_xhLV-TJpd8",
-    "provider": "Explore Eagle Nest Cams",
     "timeZone": "Europe/Rome"
   },
   {
@@ -2223,19 +2210,6 @@
     "timeZone": "Asia/Tokyo"
   },
   {
-    "id": "yt-GJhnjzX5xYI",
-    "name": "Odaiba Live Camera - Tokyo Aqua Symphony お台場ライブカメラ東京アクアシンフォニー 4K HDR LIVE",
-    "city": "Tokyo",
-    "country": "Japan",
-    "countryCode": "JP",
-    "latitude": 35.676,
-    "longitude": 139.65,
-    "player": "youtube",
-    "youtubeVideoId": "GJhnjzX5xYI",
-    "provider": "Tokyo Views LIVE",
-    "timeZone": "Asia/Tokyo"
-  },
-  {
     "id": "yt-Iv2VUE_UhRQ",
     "name": "[4K] 上高地河童橋ライブカメラ KAMIKOCHI KAPPA-BASHI LIVE CAMERA",
     "city": "Tokyo",
@@ -2299,19 +2273,6 @@
     "youtubeVideoId": "ZN4gh5IOowM",
     "provider": "大丸有協議会",
     "timeZone": "Asia/Tokyo"
-  },
-  {
-    "id": "yt-Q-Nvwf4_6ig",
-    "name": "KL Atmosphere Daily Live Stream (27 Disember 2026)",
-    "city": "Kuala Lumpur",
-    "country": "Malaysia",
-    "countryCode": "MY",
-    "latitude": 3.139,
-    "longitude": 101.687,
-    "player": "youtube",
-    "youtubeVideoId": "Q-Nvwf4_6ig",
-    "provider": "KL Atmosphere Daily",
-    "timeZone": "Asia/Kuala_Lumpur"
   },
   {
     "id": "yt-IEq-ybYkNnA",
@@ -2402,6 +2363,19 @@
     "player": "youtube",
     "youtubeVideoId": "dNy02FTUQIE",
     "provider": "webcamsdemexico",
+    "timeZone": "America/Mexico_City"
+  },
+  {
+    "id": "yt-hbmeqWdDLjk",
+    "name": "Gallup, NM | BNSF Gallup Sub MP 157.5 - East | SouthWest RailCams LIVE",
+    "city": "Mexico City",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "latitude": 35.52808,
+    "longitude": -108.74258,
+    "player": "youtube",
+    "youtubeVideoId": "hbmeqWdDLjk",
+    "provider": "SouthWest RailCams",
     "timeZone": "America/Mexico_City"
   },
   {
@@ -2822,7 +2796,7 @@
   },
   {
     "id": "yt-bCdlVbhsVo8",
-    "name": "PHILIPPINES Live camera Agdao Farmers Market, Hener Fish cam 1, Davao City #phil",
+    "name": "PHILIPPINES Live camera Agdao Farmers Market, Fish cam 1, Davao City #philippine",
     "city": "Cebu",
     "country": "Philippines",
     "countryCode": "PH",
@@ -3117,6 +3091,19 @@
     "player": "youtube",
     "youtubeVideoId": "MiyqB-x_rfc",
     "provider": "Key to Cape Town",
+    "timeZone": "Africa/Johannesburg"
+  },
+  {
+    "id": "yt-_xhLV-TJpd8",
+    "name": "LIVE Black Eagle Nest Cam: South Africa - Africam | explore.org",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "latitude": -24.00823,
+    "longitude": 30.68382,
+    "player": "youtube",
+    "youtubeVideoId": "_xhLV-TJpd8",
+    "provider": "Explore Eagle Nest Cams",
     "timeZone": "Africa/Johannesburg"
   },
   {
@@ -3900,20 +3887,20 @@
     "timeZone": "Europe/Istanbul"
   },
   {
-    "id": "yt-48jYxG1FbXk",
-    "name": "LIVE DRAW POIPET | BULLSEYE | Railcam: Ashland, VA USA | Virtual Railfan | KYIV",
+    "id": "yt-Ta4xVK4iT3k",
+    "name": "24/7 Live Cams: Ukraine – Russia Conflict",
     "city": "Kyiv",
     "country": "Ukraine",
     "countryCode": "UA",
     "latitude": 50.45,
     "longitude": 30.524,
     "player": "youtube",
-    "youtubeVideoId": "48jYxG1FbXk",
-    "provider": "LIVE DRAW BOBBY",
+    "youtubeVideoId": "Ta4xVK4iT3k",
+    "provider": "Live Perspectives",
     "timeZone": "Europe/Kyiv"
   },
   {
-    "id": "yt-kxp7cHf9aco",
+    "id": "yt-b3OKSuH98Rw",
     "name": "UKRAINE LIVE NOW Real-Time Cameras Kyiv, Kharkiv, Odesa, Zaporizhzhia, Donetsk a",
     "city": "Kyiv",
     "country": "Ukraine",
@@ -3921,7 +3908,7 @@
     "latitude": 50.45,
     "longitude": 30.524,
     "player": "youtube",
-    "youtubeVideoId": "kxp7cHf9aco",
+    "youtubeVideoId": "b3OKSuH98Rw",
     "provider": "Aurelian Mocanu",
     "timeZone": "Europe/Kyiv"
   },
@@ -3949,6 +3936,19 @@
     "player": "youtube",
     "youtubeVideoId": "P5TFBzXuOVY",
     "provider": "SkyRadar 24",
+    "timeZone": "Asia/Dubai"
+  },
+  {
+    "id": "yt-11aNch3sOCI",
+    "name": "Interstellar Tower, JVT Dubai | Live Construction Camera | Mr. Eight Development",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "countryCode": "AE",
+    "latitude": 25.205,
+    "longitude": 55.271,
+    "player": "youtube",
+    "youtubeVideoId": "11aNch3sOCI",
+    "provider": "Mr. Eight | Branded Residences",
     "timeZone": "Asia/Dubai"
   },
   {
@@ -4069,15 +4069,15 @@
     "timeZone": "Europe/London"
   },
   {
-    "id": "yt-BbkN2mT30fY",
-    "name": "Heathrow Airport Live - Sunday 27th December 2026",
+    "id": "yt--Hye74807VI",
+    "name": "Heathrow Airport Live - Monday 28th December 2026",
     "city": "London",
     "country": "United Kingdom",
     "countryCode": "GB",
     "latitude": 51.46799,
     "longitude": -0.45505,
     "player": "youtube",
-    "youtubeVideoId": "BbkN2mT30fY",
+    "youtubeVideoId": "-Hye74807VI",
     "provider": "Flight Focus 365",
     "timeZone": "Europe/London"
   },
@@ -4278,7 +4278,7 @@
   },
   {
     "id": "yt-wPCrbAjyl6U",
-    "name": "Boston Common LIVE - Christmas on the Common | 24/7 Boston Skyline Webcam",
+    "name": "Boston Common LIVE - Coastal Flood Warning | 24/7 Boston Skyline Webcam",
     "city": "Boston",
     "country": "United States",
     "countryCode": "US",
@@ -4706,41 +4706,41 @@
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-ct7IRmzDggk",
-    "name": "San Diego Shelter Island (N) Live Web Cam",
+    "id": "yt-fc58f5x18-w",
+    "name": "San Diego Harbor Island (S) Live Web Cam 4K",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 32.71943,
-    "longitude": -117.22042,
+    "latitude": 32.72416,
+    "longitude": -117.21308,
     "player": "youtube",
-    "youtubeVideoId": "ct7IRmzDggk",
+    "youtubeVideoId": "fc58f5x18-w",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-OUB8NDFSmFI",
-    "name": "San Diego Shelter Island Live Web Cam 4K",
+    "id": "yt-iaBfYxbmwXA",
+    "name": "San Diego Harbor Island Live Web Cam 4K",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 32.71943,
-    "longitude": -117.22042,
+    "latitude": 32.72416,
+    "longitude": -117.21308,
     "player": "youtube",
-    "youtubeVideoId": "OUB8NDFSmFI",
+    "youtubeVideoId": "iaBfYxbmwXA",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-cvP_F-c2Upw",
-    "name": "The Rooftop Bar | Oceanside, CA | San Diego Web Cam",
+    "id": "yt-edz0ux7JClE",
+    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 33.19457,
-    "longitude": -117.38279,
+    "latitude": 32.71574,
+    "longitude": -117.16108,
     "player": "youtube",
-    "youtubeVideoId": "cvP_F-c2Upw",
+    "youtubeVideoId": "edz0ux7JClE",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
