@@ -286,19 +286,6 @@
     "timeZone": "Australia/Sydney"
   },
   {
-    "id": "yt-6FLSjlQhiKo",
-    "name": "Sydney Harbour Live Camera 🇦🇺 | Clean Bridge & Opera House View",
-    "city": "Sydney",
-    "country": "Australia",
-    "countryCode": "AU",
-    "latitude": -33.869,
-    "longitude": 151.209,
-    "player": "youtube",
-    "youtubeVideoId": "6FLSjlQhiKo",
-    "provider": "Sydney Harbour LIVE",
-    "timeZone": "Australia/Sydney"
-  },
-  {
     "id": "yt-QRGbHr9Vcqo",
     "name": "Sydney Kingsford Smith Airport | Live Flight Arrivals & Departure Informations |",
     "city": "Sydney",
@@ -309,6 +296,19 @@
     "player": "youtube",
     "youtubeVideoId": "QRGbHr9Vcqo",
     "provider": "Live Airways Australia",
+    "timeZone": "Australia/Sydney"
+  },
+  {
+    "id": "yt-6FLSjlQhiKo",
+    "name": "Sydney New Year's Eve Fireworks 2026 LIVE | Sydney Harbour Bridge",
+    "city": "Sydney",
+    "country": "Australia",
+    "countryCode": "AU",
+    "latitude": -33.869,
+    "longitude": 151.209,
+    "player": "youtube",
+    "youtubeVideoId": "6FLSjlQhiKo",
+    "provider": "Sydney Harbour LIVE",
     "timeZone": "Australia/Sydney"
   },
   {
@@ -699,6 +699,19 @@
     "player": "youtube",
     "youtubeVideoId": "ygedW8Q-pOc",
     "provider": "skyviewca",
+    "timeZone": "America/Toronto"
+  },
+  {
+    "id": "yt-NVSVgA-oGvc",
+    "name": "LIVE World Cams 24/7 Paris, Chicago, Sydney, Niagara Falls & More",
+    "city": "Niagara Falls",
+    "country": "Canada",
+    "countryCode": "CA",
+    "latitude": 43.09,
+    "longitude": -79.075,
+    "player": "youtube",
+    "youtubeVideoId": "NVSVgA-oGvc",
+    "provider": "The Traveler Shorts",
     "timeZone": "America/Toronto"
   },
   {
@@ -1157,19 +1170,6 @@
     "timeZone": "Europe/Paris"
   },
   {
-    "id": "yt-qp_nJUfrTok",
-    "name": "Live Deer Cam 24/7 | Whitetail Deer Feeding Live from Canada",
-    "city": "Nice",
-    "country": "France",
-    "countryCode": "FR",
-    "latitude": 56.13037,
-    "longitude": -106.34677,
-    "player": "youtube",
-    "youtubeVideoId": "qp_nJUfrTok",
-    "provider": "Deer Streams",
-    "timeZone": "Europe/Paris"
-  },
-  {
     "id": "yt-2G2aFuZEYVM",
     "name": "Savona Webcam Live - Spiaggia di Zinola",
     "city": "Nice",
@@ -1547,32 +1547,6 @@
     "timeZone": "Asia/Makassar"
   },
   {
-    "id": "yt-ct7IRmzDggk",
-    "name": "San Diego Shelter Island (N) Live Web Cam",
-    "city": "Bali",
-    "country": "Indonesia",
-    "countryCode": "ID",
-    "latitude": 32.71943,
-    "longitude": -117.22042,
-    "player": "youtube",
-    "youtubeVideoId": "ct7IRmzDggk",
-    "provider": "San Diego Web Cam",
-    "timeZone": "Asia/Makassar"
-  },
-  {
-    "id": "yt-OUB8NDFSmFI",
-    "name": "San Diego Shelter Island Live Web Cam 4K",
-    "city": "Bali",
-    "country": "Indonesia",
-    "countryCode": "ID",
-    "latitude": 32.71943,
-    "longitude": -117.22042,
-    "player": "youtube",
-    "youtubeVideoId": "OUB8NDFSmFI",
-    "provider": "San Diego Web Cam",
-    "timeZone": "Asia/Makassar"
-  },
-  {
     "id": "yt-wCPR2Lieee8",
     "name": "Dj Breakbeat Indonesia X Stadium Jakarta 2026 Nonstop 24 Jam",
     "city": "Jakarta",
@@ -1596,19 +1570,6 @@
     "player": "youtube",
     "youtubeVideoId": "zZowGIkUb-k",
     "provider": "ApriNaLdyTM",
-    "timeZone": "Asia/Jakarta"
-  },
-  {
-    "id": "yt-Cv3vdaZQvuk",
-    "name": "Live Rec CAMPURSARI DHIMAS TEDJO SRAGENAN KOPLOJOSS JISS !!!",
-    "city": "Jakarta",
-    "country": "Indonesia",
-    "countryCode": "ID",
-    "latitude": -6.208,
-    "longitude": 106.846,
-    "player": "youtube",
-    "youtubeVideoId": "Cv3vdaZQvuk",
-    "provider": "Anugrah Mandiri Jakarta Production's",
     "timeZone": "Asia/Jakarta"
   },
   {
@@ -2418,19 +2379,6 @@
     "timeZone": "America/Mexico_City"
   },
   {
-    "id": "yt-8ucy5a4oQ2g",
-    "name": "Skid Row - Los Angeles - Live Cam",
-    "city": "Mexico City",
-    "country": "Mexico",
-    "countryCode": "MX",
-    "latitude": 19.433,
-    "longitude": -99.133,
-    "player": "youtube",
-    "youtubeVideoId": "8ucy5a4oQ2g",
-    "provider": "Mexico Live",
-    "timeZone": "America/Mexico_City"
-  },
-  {
     "id": "yt-ydYDqZQpim8",
     "name": "Namibia: Live stream in the Namib Desert",
     "city": "Windhoek",
@@ -2455,6 +2403,19 @@
     "youtubeVideoId": "Dgm3RMVy-OY",
     "provider": "Namibia LiveStream | Discover Namibia",
     "timeZone": "Africa/Windhoek"
+  },
+  {
+    "id": "yt-E7Q0q5x7OyE",
+    "name": "KATHMANDU LIVE CAM 🇳🇵 | NEPAL'S CAPITAL CITY LIVE | WEBCAM NEPAL",
+    "city": "Kathmandu",
+    "country": "Nepal",
+    "countryCode": "NP",
+    "latitude": 27.717,
+    "longitude": 85.324,
+    "player": "youtube",
+    "youtubeVideoId": "E7Q0q5x7OyE",
+    "provider": "\tWEBCAM NEPAL – PLACES",
+    "timeZone": "Asia/Kathmandu"
   },
   {
     "id": "yt-1phWWCgzXgM",
@@ -2558,6 +2519,19 @@
     "player": "youtube",
     "youtubeVideoId": "wVtzYZkjQS8",
     "provider": "Auckland Viaduct View",
+    "timeZone": "Pacific/Auckland"
+  },
+  {
+    "id": "yt-GvXKCE6VjUs",
+    "name": "LIVE Auckland Airport Flight Tracker | AKL / NZAA | 24/7 AirDeck Live",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "countryCode": "NZ",
+    "latitude": -36.849,
+    "longitude": 174.763,
+    "player": "youtube",
+    "youtubeVideoId": "GvXKCE6VjUs",
+    "provider": "AirDeck Live",
     "timeZone": "Pacific/Auckland"
   },
   {
@@ -2922,19 +2896,6 @@
     "player": "youtube",
     "youtubeVideoId": "w7rzgn6WXs8",
     "provider": "Playocean",
-    "timeZone": "Europe/Lisbon"
-  },
-  {
-    "id": "yt-vfeM7Fq2tno",
-    "name": "Lisbon Airport Live 24/7 | Aeroporto de Lisboa em Direto | Plane Spotting in 3D",
-    "city": "Lisbon",
-    "country": "Portugal",
-    "countryCode": "PT",
-    "latitude": 38.77885,
-    "longitude": -9.13198,
-    "player": "youtube",
-    "youtubeVideoId": "vfeM7Fq2tno",
-    "provider": "AirNav Radar",
     "timeZone": "Europe/Lisbon"
   },
   {
@@ -3783,7 +3744,7 @@
     "timeZone": "Asia/Bangkok"
   },
   {
-    "id": "yt-ZsjyotdCCo4",
+    "id": "yt-VdDW3axpMUw",
     "name": "Soi Buakhao, Pattaya Live, Thailand",
     "city": "Pattaya",
     "country": "Thailand",
@@ -3791,7 +3752,7 @@
     "latitude": 12.927,
     "longitude": 100.877,
     "player": "youtube",
-    "youtubeVideoId": "ZsjyotdCCo4",
+    "youtubeVideoId": "VdDW3axpMUw",
     "provider": "ole petter løbak (ice_baby)",
     "timeZone": "Asia/Bangkok"
   },
@@ -3887,6 +3848,19 @@
     "timeZone": "Europe/Istanbul"
   },
   {
+    "id": "yt-u_2hiX8JFaw",
+    "name": "ISTANBUL in 4K – Mystic Anatolian Soul | Golden Sunrise Over Süleymaniye Mosque",
+    "city": "Istanbul",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "latitude": 41.008,
+    "longitude": 28.978,
+    "player": "youtube",
+    "youtubeVideoId": "u_2hiX8JFaw",
+    "provider": "Anatolian Airwaves",
+    "timeZone": "Europe/Istanbul"
+  },
+  {
     "id": "yt-v4wU629WmXk",
     "name": "Istanbul Airport LIVE · IST Departures & Arrivals Board + Runway Radar 24/7",
     "city": "Istanbul",
@@ -3952,6 +3926,19 @@
     "timeZone": "Europe/Kyiv"
   },
   {
+    "id": "yt-zqo-rPrRB84",
+    "name": "UKRAINE LIVE NOW Real-Time Cameras Kyiv, Kharkiv, Odesa, Zaporizhzhia, Donetsk a",
+    "city": "Kyiv",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "latitude": 50.45,
+    "longitude": 30.524,
+    "player": "youtube",
+    "youtubeVideoId": "zqo-rPrRB84",
+    "provider": "Aurelian Mocanu",
+    "timeZone": "Europe/Kyiv"
+  },
+  {
     "id": "yt-e2gC37ILQmk",
     "name": "Ukraine live cam from Kyiv, Odessa, Kharkiv, Kramatorsk, Sloviansk, Donetsk, Dni",
     "city": "Kyiv",
@@ -3975,6 +3962,19 @@
     "player": "youtube",
     "youtubeVideoId": "P5TFBzXuOVY",
     "provider": "SkyRadar 24",
+    "timeZone": "Asia/Dubai"
+  },
+  {
+    "id": "yt-meHvoq4AuKY",
+    "name": "Dubai International Airport LIVE (DXB) | 3D Flight Tracker & Plane Spotting",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "countryCode": "AE",
+    "latitude": 25.205,
+    "longitude": 55.271,
+    "player": "youtube",
+    "youtubeVideoId": "meHvoq4AuKY",
+    "provider": "Plane Spotting JFK LAX O'Hare Haneda",
     "timeZone": "Asia/Dubai"
   },
   {
@@ -4092,19 +4092,6 @@
     "player": "youtube",
     "youtubeVideoId": "zMCea32gpmg",
     "provider": "EarthCam",
-    "timeZone": "Europe/London"
-  },
-  {
-    "id": "yt-4HP1jCt3-dQ",
-    "name": "Heathrow Airport Live - Tuesday 29th December 2026",
-    "city": "London",
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "latitude": 51.46799,
-    "longitude": -0.45505,
-    "player": "youtube",
-    "youtubeVideoId": "4HP1jCt3-dQ",
-    "provider": "Flight Focus 365",
     "timeZone": "Europe/London"
   },
   {
@@ -4745,28 +4732,28 @@
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-iaBfYxbmwXA",
-    "name": "San Diego Harbor Island Live Web Cam 4K",
+    "id": "yt-ct7IRmzDggk",
+    "name": "San Diego Shelter Island (N) Live Web Cam",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 32.72416,
-    "longitude": -117.21308,
+    "latitude": 32.71943,
+    "longitude": -117.22042,
     "player": "youtube",
-    "youtubeVideoId": "iaBfYxbmwXA",
+    "youtubeVideoId": "ct7IRmzDggk",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-edz0ux7JClE",
-    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
+    "id": "yt-OUB8NDFSmFI",
+    "name": "San Diego Shelter Island Live Web Cam 4K",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 32.71574,
-    "longitude": -117.16108,
+    "latitude": 32.71943,
+    "longitude": -117.22042,
     "player": "youtube",
-    "youtubeVideoId": "edz0ux7JClE",
+    "youtubeVideoId": "OUB8NDFSmFI",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
