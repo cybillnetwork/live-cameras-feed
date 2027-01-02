@@ -260,32 +260,6 @@
     "timeZone": "Australia/Sydney"
   },
   {
-    "id": "yt-SvbOkjNK9BU",
-    "name": "New Year Eve LIVE: New Year 2027 Celebrations | NYE Colorful Fireworks From Sydn",
-    "city": "Sydney",
-    "country": "Australia",
-    "countryCode": "AU",
-    "latitude": -33.869,
-    "longitude": 151.209,
-    "player": "youtube",
-    "youtubeVideoId": "SvbOkjNK9BU",
-    "provider": "CNBC-TV18",
-    "timeZone": "Australia/Sydney"
-  },
-  {
-    "id": "yt-edz0ux7JClE",
-    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
-    "city": "Sydney",
-    "country": "Australia",
-    "countryCode": "AU",
-    "latitude": 32.71574,
-    "longitude": -117.16108,
-    "player": "youtube",
-    "youtubeVideoId": "edz0ux7JClE",
-    "provider": "San Diego Web Cam",
-    "timeZone": "Australia/Sydney"
-  },
-  {
     "id": "yt-3ipzT9sBjSE",
     "name": "Sydney Harbour at Night Fireworks & Vintage Jazz | Frame TV Art LIVE 24/7",
     "city": "Sydney",
@@ -1288,7 +1262,7 @@
   },
   {
     "id": "yt-AKgGrHtSOWo",
-    "name": "Hamburg Hafen Live 24 Poller hocken und Schiffe gucken Multicam-Stream",
+    "name": "Heute im Hafen: AIDAnova und Midnatsol legen ab 24h Livecam Hamburg",
     "city": "Hamburg",
     "country": "Germany",
     "countryCode": "DE",
@@ -1443,6 +1417,19 @@
     "timeZone": "Asia/Hong_Kong"
   },
   {
+    "id": "yt-d2eunccoFhs",
+    "name": "LIVE World Cams 24/7 Paris, Chicago, Tokyo, Niagara Falls & More",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "countryCode": "HK",
+    "latitude": 22.32,
+    "longitude": 114.169,
+    "player": "youtube",
+    "youtubeVideoId": "d2eunccoFhs",
+    "provider": "The Traveler Shorts",
+    "timeZone": "Asia/Hong_Kong"
+  },
+  {
     "id": "yt-ygC5wni2DMQ",
     "name": "【LIVE】Hong Kong Int'l Airport (VHHH/HKG) ATC Tracking｜香港國際機場｜即時航班動態＆塔台通訊",
     "city": "Hong Kong",
@@ -1495,6 +1482,19 @@
     "timeZone": "Asia/Kolkata"
   },
   {
+    "id": "yt-pCNQb6kwFK8",
+    "name": "NAPASAR PREMIER LEAGUE NPL SURAT",
+    "city": "Surat",
+    "country": "India",
+    "countryCode": "IN",
+    "latitude": 21.17,
+    "longitude": 72.831,
+    "player": "youtube",
+    "youtubeVideoId": "pCNQb6kwFK8",
+    "provider": "Shree Shyam Publicity",
+    "timeZone": "Asia/Kolkata"
+  },
+  {
     "id": "yt-L1duJDAqbJY",
     "name": "Bali Weather Live Webcam | Wide 4K Panorama from Bukit Jimbaran",
     "city": "Bali",
@@ -1518,6 +1518,45 @@
     "player": "youtube",
     "youtubeVideoId": "_DgTrpyva_o",
     "provider": "Drift Live 24",
+    "timeZone": "Asia/Makassar"
+  },
+  {
+    "id": "yt-OUB8NDFSmFI",
+    "name": "San Diego Shelter Island Live Web Cam 4K",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": 32.71943,
+    "longitude": -117.22042,
+    "player": "youtube",
+    "youtubeVideoId": "OUB8NDFSmFI",
+    "provider": "San Diego Web Cam",
+    "timeZone": "Asia/Makassar"
+  },
+  {
+    "id": "yt-cvP_F-c2Upw",
+    "name": "The Rooftop Bar | Oceanside, CA | San Diego Web Cam",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": 33.19457,
+    "longitude": -117.38279,
+    "player": "youtube",
+    "youtubeVideoId": "cvP_F-c2Upw",
+    "provider": "San Diego Web Cam",
+    "timeZone": "Asia/Makassar"
+  },
+  {
+    "id": "yt-di-4DCblWq4",
+    "name": "八里左岸即時影像 Bali Left Bank Live Camera | 新北觀光即時影像",
+    "city": "Bali",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "latitude": 25.16166,
+    "longitude": 121.42928,
+    "player": "youtube",
+    "youtubeVideoId": "di-4DCblWq4",
+    "provider": "新北旅客 New Taipei Tour",
     "timeZone": "Asia/Makassar"
   },
   {
@@ -1586,19 +1625,6 @@
     "timeZone": "Europe/Dublin"
   },
   {
-    "id": "yt-jy3fkOBIolk",
-    "name": "Dublin Port Poolbeg Lighthouse View: Live Ship Movements on the River Liffey",
-    "city": "Dublin",
-    "country": "Ireland",
-    "countryCode": "IE",
-    "latitude": 53.35,
-    "longitude": -6.26,
-    "player": "youtube",
-    "youtubeVideoId": "jy3fkOBIolk",
-    "provider": "Dublin Port",
-    "timeZone": "Europe/Dublin"
-  },
-  {
     "id": "yt-L9ZF139ihQ8",
     "name": "Live Camera from the Royal Oak Saundersfoot, Pembrokeshire",
     "city": "Dublin",
@@ -1622,6 +1648,19 @@
     "player": "youtube",
     "youtubeVideoId": "Iu5zg5iqVmw",
     "provider": "Ozolio Plus",
+    "timeZone": "Europe/Dublin"
+  },
+  {
+    "id": "yt-PJR_aGTEcgs",
+    "name": "YPI Headquarters Live - Dublin, NH",
+    "city": "Dublin",
+    "country": "Ireland",
+    "countryCode": "IE",
+    "latitude": 53.35,
+    "longitude": -6.26,
+    "player": "youtube",
+    "youtubeVideoId": "PJR_aGTEcgs",
+    "provider": "Yankee Publishing",
     "timeZone": "Europe/Dublin"
   },
   {
@@ -1834,7 +1873,7 @@
   },
   {
     "id": "yt-0IgjqQzibqE",
-    "name": "Venice Beach LIVE CAM 24/7 | Sunset & Surf Vibes | Boardwalk, Plaza & Ocean View",
+    "name": "Venice Beach LIVE CAM 24/7 4K | Los Angeles, California | Boardwalk, Sunset & Sk",
     "city": "Venice",
     "country": "Italy",
     "countryCode": "IT",
@@ -2340,16 +2379,16 @@
     "timeZone": "America/Mexico_City"
   },
   {
-    "id": "yt-WOLXumVbRic",
-    "name": "Joseph City, AZ | BNSF Gallup Sub MP 269.8 - PTZ | SouthWest RailCams LIVE",
+    "id": "yt-YPPzwDP5Mk8",
+    "name": "Mexico Beach Florida LIVE Cam Toucan's Beachfront View",
     "city": "Mexico City",
     "country": "Mexico",
     "countryCode": "MX",
-    "latitude": 34.96806,
-    "longitude": -110.4304,
+    "latitude": 19.433,
+    "longitude": -99.133,
     "player": "youtube",
-    "youtubeVideoId": "WOLXumVbRic",
-    "provider": "SouthWest RailCams",
+    "youtubeVideoId": "YPPzwDP5Mk8",
+    "provider": "Beach TV - Panama City Beach",
     "timeZone": "America/Mexico_City"
   },
   {
@@ -2377,6 +2416,19 @@
     "youtubeVideoId": "Dgm3RMVy-OY",
     "provider": "Namibia LiveStream | Discover Namibia",
     "timeZone": "Africa/Windhoek"
+  },
+  {
+    "id": "yt-7L45xgcxCcA",
+    "name": "KATHMANDU LIVE CAM 🇳🇵 | NEPAL'S CAPITAL CITY LIVE | WEBCAM NEPAL",
+    "city": "Kathmandu",
+    "country": "Nepal",
+    "countryCode": "NP",
+    "latitude": 27.717,
+    "longitude": 85.324,
+    "player": "youtube",
+    "youtubeVideoId": "7L45xgcxCcA",
+    "provider": "\tWEBCAM NEPAL – PLACES",
+    "timeZone": "Asia/Kathmandu"
   },
   {
     "id": "yt-1phWWCgzXgM",
@@ -2455,19 +2507,6 @@
     "youtubeVideoId": "ZjfFGJlkjmE",
     "provider": "Bouwwebcam - live stream & timelapse video",
     "timeZone": "Europe/Amsterdam"
-  },
-  {
-    "id": "yt-fDTsDH7-lkc",
-    "name": "24/7 LIVE: Beach Haven in Auckland New Zealand | Sea Views, Coastal Birds & Suns",
-    "city": "Auckland",
-    "country": "New Zealand",
-    "countryCode": "NZ",
-    "latitude": -36.849,
-    "longitude": 174.763,
-    "player": "youtube",
-    "youtubeVideoId": "fDTsDH7-lkc",
-    "provider": "Pablo Stockto",
-    "timeZone": "Pacific/Auckland"
   },
   {
     "id": "yt-wVtzYZkjQS8",
@@ -2949,6 +2988,19 @@
     "youtubeVideoId": "u6bcfvalxtA",
     "provider": "Mobotix Webcams Russia Live",
     "timeZone": "Europe/Moscow"
+  },
+  {
+    "id": "yt-Snb-CD0ubEA",
+    "name": "LIVE Lanzarote Airport – Webcam 24/7",
+    "city": "Singapore",
+    "country": "Singapore",
+    "countryCode": "SG",
+    "latitude": 28.95044,
+    "longitude": -13.60576,
+    "player": "youtube",
+    "youtubeVideoId": "Snb-CD0ubEA",
+    "provider": "WingCam",
+    "timeZone": "Asia/Singapore"
   },
   {
     "id": "yt-6fdFZUqi0oU",
@@ -3887,19 +3939,6 @@
     "timeZone": "Europe/Kyiv"
   },
   {
-    "id": "yt-ofoCrUl4mow",
-    "name": "UKRAINE LIVE NOW Real-Time Cameras Kyiv, Kharkiv, Odesa, Zaporizhzhia, Donetsk a",
-    "city": "Kyiv",
-    "country": "Ukraine",
-    "countryCode": "UA",
-    "latitude": 50.45,
-    "longitude": 30.524,
-    "player": "youtube",
-    "youtubeVideoId": "ofoCrUl4mow",
-    "provider": "Aurelian Mocanu",
-    "timeZone": "Europe/Kyiv"
-  },
-  {
     "id": "yt-e2gC37ILQmk",
     "name": "Ukraine live cam from Kyiv, Odessa, Kharkiv, Kramatorsk, Sloviansk, Donetsk, Dni",
     "city": "Kyiv",
@@ -3926,19 +3965,6 @@
     "timeZone": "Asia/Dubai"
   },
   {
-    "id": "yt-JVY20gn7L9c",
-    "name": "Dubai International Airport LIVE (DXB) | 3D Flight Tracker & Plane Spotting",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "countryCode": "AE",
-    "latitude": 25.205,
-    "longitude": 55.271,
-    "player": "youtube",
-    "youtubeVideoId": "JVY20gn7L9c",
-    "provider": "Plane Spotting JFK LAX O'Hare Haneda",
-    "timeZone": "Asia/Dubai"
-  },
-  {
     "id": "yt-7WMpiZ0cZkg",
     "name": "Dubai New Year 2027 Fireworks & Drone Show | Trial / LIVE #NewYear2027 #Firework",
     "city": "Dubai",
@@ -3949,32 +3975,6 @@
     "player": "youtube",
     "youtubeVideoId": "7WMpiZ0cZkg",
     "provider": "KinderMela",
-    "timeZone": "Asia/Dubai"
-  },
-  {
-    "id": "yt-az84E8OWckk",
-    "name": "LIVE | Dubai Welcomes 2027 With Spectacular Fireworks at Burj Khalifa | Dubai Ne",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "countryCode": "AE",
-    "latitude": 25.205,
-    "longitude": 55.271,
-    "player": "youtube",
-    "youtubeVideoId": "az84E8OWckk",
-    "provider": "APT",
-    "timeZone": "Asia/Dubai"
-  },
-  {
-    "id": "yt--UJp7syeRxQ",
-    "name": "New Year Fireworks 2027 LIVE: Dubai, Abu Dhabi, Bahrain, Qatar | New Year 2027 |",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "countryCode": "AE",
-    "latitude": 25.205,
-    "longitude": 55.271,
-    "player": "youtube",
-    "youtubeVideoId": "-UJp7syeRxQ",
-    "provider": "APT",
     "timeZone": "Asia/Dubai"
   },
   {
@@ -4030,6 +4030,19 @@
     "timeZone": "Europe/London"
   },
   {
+    "id": "yt-8HOmVCLZszY",
+    "name": "Palisades Tahoe LIVE Cam | Lake Tahoe Snow, Ski Slopes & Mountain Views",
+    "city": "Brighton",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "latitude": 39.19061,
+    "longitude": -120.24839,
+    "player": "youtube",
+    "youtubeVideoId": "8HOmVCLZszY",
+    "provider": "Ozolio Live",
+    "timeZone": "Europe/London"
+  },
+  {
     "id": "yt-oKHp1joZDMU",
     "name": "Weymouth Beach (UK) Live Webcam @ Cactus Tearooms (4k)",
     "city": "Brighton",
@@ -4082,15 +4095,15 @@
     "timeZone": "Europe/London"
   },
   {
-    "id": "yt-rGObgfx2Mj0",
-    "name": "Heathrow Airport Live - CROSSWIND Friday 1st January 2027",
+    "id": "yt-4Y7S_6NggHA",
+    "name": "Heathrow Airport Live - Saturday 2nd January 2027",
     "city": "London",
     "country": "United Kingdom",
     "countryCode": "GB",
     "latitude": 51.46799,
     "longitude": -0.45505,
     "player": "youtube",
-    "youtubeVideoId": "rGObgfx2Mj0",
+    "youtubeVideoId": "4Y7S_6NggHA",
     "provider": "Flight Focus 365",
     "timeZone": "Europe/London"
   },
@@ -4667,16 +4680,16 @@
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-RVLqQtrbCT8",
-    "name": "LIVE Trains Railcam | Caliente, Nevada (PTZ)",
+    "id": "yt-WOLXumVbRic",
+    "name": "Joseph City, AZ | BNSF Gallup Sub MP 269.8 - PTZ | SouthWest RailCams LIVE",
     "city": "Las Vegas",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 37.61496,
-    "longitude": -114.51194,
+    "latitude": 34.96806,
+    "longitude": -110.4304,
     "player": "youtube",
-    "youtubeVideoId": "RVLqQtrbCT8",
-    "provider": "LIVE Trains",
+    "youtubeVideoId": "WOLXumVbRic",
+    "provider": "SouthWest RailCams",
     "timeZone": "America/Los_Angeles"
   },
   {
@@ -4745,15 +4758,15 @@
     "timeZone": "America/Los_Angeles"
   },
   {
-    "id": "yt-ct7IRmzDggk",
-    "name": "San Diego Shelter Island (N) Live Web Cam",
+    "id": "yt-edz0ux7JClE",
+    "name": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
     "city": "Los Angeles",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 32.71943,
-    "longitude": -117.22042,
+    "latitude": 32.71574,
+    "longitude": -117.16108,
     "player": "youtube",
-    "youtubeVideoId": "ct7IRmzDggk",
+    "youtubeVideoId": "edz0ux7JClE",
     "provider": "San Diego Web Cam",
     "timeZone": "America/Los_Angeles"
   },
